@@ -1,0 +1,1201 @@
+txn_id,date,cost_center,school,category,vendor,amount_cad,invoice_id,po_number
+TX-00001,2025-09-27,CC-300,École C,Transport,Entretien Pro,443.25,INV-3479,PO-66861
+TX-00002,2025-11-04,CC-200,École C,Services,Transport X,131.55,INV-1830,PO-66861
+TX-00003,2025-10-28,CC-100,École C,IT,Services ABC,109.63,INV-2714,PO-66861
+TX-00004,2025-10-03,CC-200,Centre administratif,Fournitures,Fournisseur Nord,350.97,INV-1648,
+TX-00005,2025-11-10,CC-300,Centre administratif,Transport,Fournisseur Nord,198.54,INV-7773,
+TX-00006,2025-10-17,CC-200,École C,IT,Services ABC,88.53,INV-1967,
+TX-00007,2025-10-10,CC-400,École C,Fournitures,Services ABC,141.62,INV-2886,PO-66861
+TX-00008,2025-12-22,CC-300,Centre administratif,Entretien,Papeterie Mauricie,110.92,INV-7617,PO-66861
+TX-00009,2026-01-12,CC-400,Centre administratif,Fournitures,Entretien Pro,219.77,INV-5988,
+TX-00010,2025-12-13,CC-200,Centre administratif,Fournitures,Services ABC,194.67,INV-4195,PO-66861
+TX-00011,2025-12-15,CC-200,Centre administratif,Transport,Entretien Pro,382.91,INV-4031,
+TX-00012,2025-10-06,CC-100,Centre administratif,Entretien,Transport X,287.52,INV-9174,PO-66861
+TX-00013,2025-10-01,CC-400,École A,Transport,Entretien Pro,65.61,INV-4615,
+TX-00014,2026-01-18,CC-200,École B,Fournitures,Papeterie Mauricie,236.17,INV-1712,PO-66861
+TX-00015,2025-11-20,CC-400,École A,Transport,Fournisseur Nord,324.73,INV-8097,PO-66861
+TX-00016,2025-10-12,CC-100,École A,IT,Transport X,243.79,INV-2551,
+TX-00017,2026-01-03,CC-300,École A,Transport,TechQC,354.09,INV-4706,PO-66861
+TX-00018,2025-10-15,CC-200,École C,Transport,Fournisseur Nord,126.82,INV-8525,PO-66861
+TX-00019,2026-01-04,CC-400,École B,Entretien,Transport X,97.71,INV-5862,PO-66861
+TX-00020,2025-11-23,CC-200,Centre administratif,Entretien,Transport X,331.8,INV-4765,PO-66861
+TX-00021,2025-10-13,CC-100,École C,Transport,Services ABC,90.69,INV-8465,PO-66861
+TX-00022,2025-12-13,CC-400,Centre administratif,Entretien,Services ABC,44.54,INV-2982,PO-66861
+TX-00023,2025-12-09,CC-300,École A,Fournitures,Entretien Pro,352.99,INV-2394,PO-66861
+TX-00024,2025-12-16,CC-100,École A,Fournitures,Services ABC,113.21,INV-8028,PO-66861
+TX-00025,2025-10-24,CC-100,Centre administratif,IT,Transport X,148.57,INV-3716,PO-66861
+TX-00026,2025-12-19,CC-200,École A,Transport,Fournisseur Nord,73.06,INV-3109,PO-66861
+TX-00027,2025-09-22,CC-300,École B,Services,Transport X,76.59,INV-7742,PO-66861
+TX-00028,2025-11-26,CC-400,École C,Services,Fournisseur Nord,85.47,INV-9760,
+TX-00029,2025-11-22,CC-100,École B,Services,Papeterie Mauricie,143.39,INV-8431,PO-66861
+TX-00030,2025-11-19,CC-200,Centre administratif,Transport,Fournisseur Nord,230.56,INV-3474,
+TX-00031,2025-11-10,CC-400,École A,IT,TechQC,40.71,INV-8424,PO-66861
+TX-00032,2025-11-13,CC-400,École A,Fournitures,Entretien Pro,295.57,INV-8726,PO-66861
+TX-00033,2025-11-18,CC-100,Centre administratif,Services,Fournisseur Nord,84.07,INV-7574,PO-66861
+TX-00034,2025-09-21,CC-300,École C,Services,Services ABC,90.64,INV-5315,PO-66861
+TX-00035,2025-10-14,CC-400,École A,Entretien,Transport X,281.63,INV-7249,PO-66861
+TX-00036,2025-10-15,CC-100,École B,Transport,TechQC,172.69,INV-9416,
+TX-00037,2025-10-26,CC-200,École A,Services,Services ABC,66.77,INV-1298,PO-66861
+TX-00038,2025-11-05,CC-200,Centre administratif,Fournitures,TechQC,601.23,INV-3666,
+TX-00039,2025-12-09,CC-400,École B,Entretien,Papeterie Mauricie,103.61,INV-7674,PO-66861
+TX-00040,2025-09-22,CC-400,École B,Transport,Entretien Pro,212.89,INV-9325,
+TX-00041,2025-11-24,CC-300,Centre administratif,IT,Services ABC,206.42,INV-4014,PO-66861
+TX-00042,2025-12-24,CC-300,École A,Entretien,Transport X,453.67,INV-3724,
+TX-00043,2025-10-09,CC-100,Centre administratif,Fournitures,TechQC,134.8,INV-8947,PO-66861
+TX-00044,2025-12-30,CC-300,Centre administratif,Fournitures,Transport X,349.07,INV-5033,PO-66861
+TX-00045,2025-10-08,CC-200,École A,Fournitures,Papeterie Mauricie,111.92,INV-1308,PO-66861
+TX-00046,2025-11-06,CC-400,École B,Entretien,Transport X,375.92,INV-6692,PO-66861
+TX-00047,2026-01-05,CC-100,Centre administratif,Services,Transport X,110.39,INV-1085,PO-66861
+TX-00048,2026-01-13,CC-300,École B,Transport,Papeterie Mauricie,143.25,INV-5989,
+TX-00049,2025-11-26,CC-300,École C,Fournitures,Fournisseur Nord,621.65,INV-4914,PO-66861
+TX-00050,2026-01-14,CC-300,École A,Services,Nouveau Fournisseur,311.84,INV-7036,
+TX-00051,2026-01-02,CC-400,Centre administratif,Services,Transport X,194.68,INV-3557,PO-66861
+TX-00052,2025-11-18,CC-400,École B,Entretien,Services ABC,778.47,INV-7263,PO-66861
+TX-00053,2025-09-24,CC-200,École A,IT,Transport X,229.27,INV-2008,PO-66861
+TX-00054,2025-11-24,CC-200,École A,Transport,Services ABC,106.65,INV-3410,PO-66861
+TX-00055,2025-10-13,CC-200,Centre administratif,Transport,Papeterie Mauricie,292.22,INV-9487,
+TX-00056,2025-09-30,CC-100,École B,Transport,Entretien Pro,84.09,INV-1078,PO-66861
+TX-00057,2025-10-12,CC-200,École C,Fournitures,Papeterie Mauricie,377.44,INV-9889,PO-66861
+TX-00058,2025-11-04,CC-200,École C,Services,Services ABC,396.98,INV-7510,PO-66861
+TX-00059,2025-11-27,CC-300,École B,IT,Services ABC,124.91,INV-5386,PO-66861
+TX-00060,2025-11-18,CC-300,École B,Entretien,Fournisseur Nord,120.53,INV-6401,
+TX-00061,2025-12-18,CC-400,École A,Entretien,Services ABC,203.31,INV-4386,
+TX-00062,2025-11-20,CC-400,École C,Fournitures,Services ABC,182.95,INV-6069,PO-66861
+TX-00063,2025-12-04,CC-300,École B,Entretien,Fournisseur Nord,96.01,INV-2993,
+TX-00064,2025-12-20,CC-300,Centre administratif,Services,Fournisseur Nord,262.24,INV-5460,PO-66861
+TX-00065,2025-09-21,CC-200,École A,Fournitures,Papeterie Mauricie,48.08,INV-4687,PO-66861
+TX-00066,2026-01-17,CC-200,École C,Services,Services ABC,136.82,INV-9354,PO-66861
+TX-00067,2026-01-07,CC-200,École A,Services,Transport X,139.41,INV-9467,PO-66861
+TX-00068,2025-12-26,CC-400,École A,Fournitures,Entretien Pro,151.77,INV-3672,PO-66861
+TX-00069,2025-09-24,CC-400,École B,IT,Services ABC,221.34,INV-6619,PO-66861
+TX-00070,2025-10-27,CC-200,Centre administratif,Entretien,TechQC,81.6,INV-9207,PO-66861
+TX-00071,2025-10-05,CC-300,École C,Entretien,Papeterie Mauricie,265.74,INV-4215,PO-66861
+TX-00072,2025-12-25,CC-100,École A,Transport,Fournisseur Nord,161.24,INV-2511,PO-66861
+TX-00073,2025-10-24,CC-100,Centre administratif,Services,Fournisseur Nord,118.79,INV-9769,PO-66861
+TX-00074,2025-12-05,CC-300,École B,IT,Entretien Pro,74.56,INV-7249,PO-66861
+TX-00075,2025-11-21,CC-200,École B,Services,Papeterie Mauricie,84.01,INV-3694,PO-66861
+TX-00076,2026-01-18,CC-200,École C,Entretien,Transport X,229.11,INV-9472,PO-66861
+TX-00077,2025-11-05,CC-400,Centre administratif,Transport,Papeterie Mauricie,491.9915345100769,INV-8915,
+TX-00078,2025-10-11,CC-100,École C,Transport,TechQC,189.0,INV-2387,
+TX-00079,2025-10-31,CC-300,École B,Transport,Entretien Pro,361.51,INV-4502,PO-66861
+TX-00080,2025-12-31,CC-300,École B,Services,Entretien Pro,354.68,INV-7930,PO-66861
+TX-00081,2025-11-15,CC-200,École A,Entretien,Fournisseur Nord,499.82,INV-3188,PO-66861
+TX-00082,2025-12-17,CC-300,École B,Transport,TechQC,149.52,INV-3457,
+TX-00083,2025-09-25,CC-100,Centre administratif,Fournitures,Papeterie Mauricie,89.54,INV-5678,
+TX-00084,2025-10-05,CC-400,École C,Transport,Transport X,351.9,INV-1531,PO-66861
+TX-00085,2025-12-27,CC-400,École B,Services,Fournisseur Nord,221.68,INV-5152,PO-66861
+TX-00086,2025-11-18,CC-100,École B,Services,Services ABC,376.37,INV-4880,
+TX-00087,2025-09-28,CC-300,École A,Fournitures,Transport X,182.58,INV-2110,
+TX-00088,2025-10-09,CC-400,École B,Services,Papeterie Mauricie,394.32,INV-7290,PO-66861
+TX-00089,2025-10-26,CC-100,École C,Transport,Papeterie Mauricie,314.24,INV-6070,PO-66861
+TX-00090,2025-11-03,CC-400,École B,Services,Nouveau Fournisseur,404.3,INV-3550,
+TX-00091,2026-01-13,CC-200,École A,Transport,Services ABC,251.46,INV-5296,
+TX-00092,2025-10-21,CC-200,École B,IT,Fournisseur Nord,234.75,INV-9551,
+TX-00093,2025-11-23,CC-400,École C,Transport,Papeterie Mauricie,210.92,INV-3826,
+TX-00094,2026-01-08,CC-200,École B,Fournitures,Fournisseur Nord,209.94,INV-1020,
+TX-00095,2025-12-20,CC-100,École C,IT,Fournisseur Nord,345.03,INV-2438,
+TX-00096,2025-11-15,CC-300,École C,Entretien,TechQC,129.96,INV-3409,PO-66861
+TX-00097,2025-10-23,CC-300,École B,Entretien,Entretien Pro,560.14,INV-1995,PO-66861
+TX-00098,2025-11-19,CC-200,École C,Services,TechQC,169.18,INV-4074,PO-66861
+TX-00099,2025-11-06,CC-300,École B,Entretien,TechQC,343.95,INV-4904,PO-66861
+TX-00100,2025-10-06,CC-100,École B,Services,Services ABC,170.95,INV-4337,PO-66861
+TX-00101,2025-10-28,CC-300,École C,Fournitures,TechQC,154.42,INV-6952,
+TX-00102,2025-12-06,CC-400,École C,Fournitures,Transport X,679.23,INV-3696,
+TX-00103,2025-11-02,CC-400,École A,IT,TechQC,148.25,INV-2627,
+TX-00104,2025-11-08,CC-100,Centre administratif,Services,Transport X,79.03,INV-1192,PO-66861
+TX-00105,2026-01-06,CC-400,Centre administratif,Entretien,TechQC,113.96,INV-7790,PO-66861
+TX-00106,2026-01-11,CC-200,École C,Services,Services ABC,147.5,INV-2889,PO-66861
+TX-00107,2025-10-31,CC-100,École A,Fournitures,TechQC,735.74,INV-3473,PO-66861
+TX-00108,2025-12-03,CC-200,École B,IT,Papeterie Mauricie,207.35,INV-3354,PO-66861
+TX-00109,2025-11-08,CC-200,École C,Transport,Fournisseur Nord,332.81,INV-9707,PO-66861
+TX-00110,2025-12-11,CC-400,Centre administratif,Entretien,TechQC,94.53,INV-7051,
+TX-00111,2025-12-22,CC-200,Centre administratif,Entretien,Transport X,227.97,INV-6455,PO-66861
+TX-00112,2025-12-31,CC-300,École A,Services,Fournisseur Nord,280.47,INV-4395,PO-66861
+TX-00113,2025-12-04,CC-300,École C,Services,TechQC,584.68,INV-8563,PO-66861
+TX-00114,2025-10-13,CC-200,Centre administratif,Entretien,Transport X,115.29,INV-7500,PO-66861
+TX-00115,2025-12-01,CC-100,École C,Services,Papeterie Mauricie,268.34,INV-9515,
+TX-00116,2025-12-04,CC-400,École B,Services,Services ABC,220.67,INV-4981,PO-66861
+TX-00117,2025-11-10,CC-200,École C,Fournitures,Papeterie Mauricie,93.31,INV-3060,PO-66861
+TX-00118,2025-09-23,CC-200,École B,Transport,TechQC,178.99,INV-4066,PO-66861
+TX-00119,2025-12-02,CC-200,École A,Services,Transport X,152.74,INV-8185,
+TX-00120,2025-11-09,CC-300,Centre administratif,Fournitures,TechQC,39.99,INV-2430,
+TX-00121,2025-11-27,CC-100,École A,Fournitures,Fournisseur Nord,267.5,INV-6426,PO-66861
+TX-00122,2025-11-07,CC-100,École C,Entretien,Transport X,257.54,INV-3054,
+TX-00123,2025-11-26,CC-400,École B,Fournitures,Entretien Pro,136.28,INV-8686,
+TX-00124,2025-11-03,CC-400,Centre administratif,Services,Fournisseur Nord,75.94,INV-9112,PO-66861
+TX-00125,2025-11-14,CC-300,École B,Services,Services ABC,474.34,INV-7215,PO-66861
+TX-00126,2025-10-29,CC-400,Centre administratif,IT,Fournisseur Nord,215.49,INV-5095,PO-66861
+TX-00127,2025-09-26,CC-200,École B,Transport,Entretien Pro,351.02,INV-6800,PO-66861
+TX-00128,2025-12-31,CC-400,École A,Fournitures,Entretien Pro,453.37,INV-3821,PO-66861
+TX-00129,2025-11-12,CC-400,École B,IT,Fournisseur Nord,129.21,INV-6776,PO-66861
+TX-00130,2025-11-27,CC-200,École C,IT,Services ABC,307.32,INV-2964,
+TX-00131,2025-12-07,CC-300,Centre administratif,Transport,Services ABC,154.97,INV-4522,PO-66861
+TX-00132,2025-12-21,CC-100,Centre administratif,Services,Papeterie Mauricie,174.05,INV-8888,PO-66861
+TX-00133,2026-01-12,CC-200,École B,Entretien,Entretien Pro,171.46,INV-1940,PO-66861
+TX-00134,2025-12-01,CC-300,École A,Transport,Fournisseur Nord,181.12,INV-7337,PO-66861
+TX-00135,2025-10-11,CC-100,École B,IT,Fournisseur Nord,373.93,INV-3847,PO-66861
+TX-00136,2026-01-07,CC-400,École C,IT,Papeterie Mauricie,196.47,INV-7249,PO-66861
+TX-00137,2025-12-01,CC-400,École B,Fournitures,TechQC,164.03,INV-7211,PO-66861
+TX-00138,2025-09-24,CC-200,Centre administratif,Fournitures,Transport X,151.45,INV-8240,
+TX-00139,2025-09-26,CC-200,École B,Fournitures,Papeterie Mauricie,226.3,INV-6737,PO-66861
+TX-00140,2025-12-24,CC-100,École A,Transport,Fournisseur Nord,101.33,INV-3171,
+TX-00141,2026-01-18,CC-200,École B,Services,Services ABC,130.75,INV-6753,PO-66861
+TX-00142,2025-10-30,CC-100,École A,Entretien,Nouveau Fournisseur,245.3,INV-7578,PO-66861
+TX-00143,2026-01-17,CC-400,École A,Entretien,Transport X,125.49,INV-5124,
+TX-00144,2025-12-13,CC-400,École B,Fournitures,Fournisseur Nord,167.84,INV-1642,
+TX-00145,2025-11-20,CC-100,École A,IT,Transport X,121.87,INV-8711,PO-66861
+TX-00146,2025-10-06,CC-100,École B,Transport,Services ABC,666.85,INV-6983,PO-66861
+TX-00147,2026-01-07,CC-100,Centre administratif,Fournitures,Transport X,430.04,INV-3438,PO-66861
+TX-00148,2025-10-31,CC-100,École B,Fournitures,Fournisseur Nord,242.86,INV-3899,PO-66861
+TX-00149,2025-11-16,CC-300,Centre administratif,Entretien,Entretien Pro,175.06,INV-8961,PO-66861
+TX-00150,2026-01-03,CC-100,École B,Fournitures,Fournisseur Nord,752.95,INV-6955,PO-66861
+TX-00151,2025-10-09,CC-100,École A,Transport,Papeterie Mauricie,223.61,INV-7793,PO-66861
+TX-00152,2025-10-09,CC-400,Centre administratif,Transport,TechQC,171.32,INV-3039,
+TX-00153,2025-11-22,CC-300,École A,IT,Papeterie Mauricie,220.75,INV-2544,PO-66861
+TX-00154,2025-09-27,CC-200,École C,Transport,Fournisseur Nord,221.15,INV-4181,PO-66861
+TX-00155,2025-11-07,CC-100,École A,Transport,Fournisseur Nord,453.37,INV-7798,PO-66861
+TX-00156,2025-10-02,CC-300,École C,IT,Services ABC,179.05,INV-7031,
+TX-00157,2025-09-25,CC-200,École C,Services,Fournisseur Nord,709.5,INV-3133,PO-66861
+TX-00158,2025-11-11,CC-300,École A,Entretien,Services ABC,102.17,INV-9454,PO-66861
+TX-00159,2025-12-16,CC-400,École B,IT,Fournisseur Nord,284.61,INV-2153,
+TX-00160,2026-01-01,CC-200,École A,IT,Papeterie Mauricie,94.52,INV-4066,PO-66861
+TX-00161,2025-11-12,CC-100,École C,Entretien,Services ABC,590.59,INV-6944,
+TX-00162,2025-12-26,CC-300,Centre administratif,Services,TechQC,146.22,INV-2522,PO-66861
+TX-00163,2025-10-20,CC-400,École C,IT,Services ABC,174.54,INV-5382,PO-66861
+TX-00164,2025-09-29,CC-200,École B,Transport,Fournisseur Nord,330.55,INV-2121,PO-66861
+TX-00165,2025-12-20,CC-200,École C,Services,Services ABC,409.92,INV-7927,
+TX-00166,2025-11-13,CC-300,Centre administratif,IT,Transport X,88.0,INV-7041,
+TX-00167,2026-01-13,CC-400,École C,Fournitures,Services ABC,144.75,INV-1210,
+TX-00168,2025-12-28,CC-200,École B,Entretien,Papeterie Mauricie,73.21,INV-9048,PO-66861
+TX-00169,2025-12-04,CC-200,École A,Entretien,Transport X,198.19,INV-8892,PO-66861
+TX-00170,2025-10-04,CC-100,École C,IT,Papeterie Mauricie,169.71,INV-1152,PO-66861
+TX-00171,2025-09-24,CC-100,Centre administratif,Services,Entretien Pro,144.49,INV-6220,
+TX-00172,2025-11-03,CC-300,École C,Transport,Entretien Pro,116.18,INV-4103,
+TX-00173,2025-11-09,CC-400,Centre administratif,Services,Services ABC,141.06,INV-4965,PO-66861
+TX-00174,2025-11-11,CC-200,École A,Fournitures,Transport X,111.59,INV-2520,PO-66861
+TX-00175,2026-01-11,CC-200,École A,Entretien,Services ABC,255.65,INV-3037,
+TX-00176,2025-12-04,CC-200,École A,Entretien,TechQC,485.59,INV-4706,PO-66861
+TX-00177,2025-09-23,CC-200,Centre administratif,IT,Papeterie Mauricie,51.68,INV-3461,
+TX-00178,2025-11-30,CC-400,École B,Services,TechQC,168.11,INV-2190,PO-66861
+TX-00179,2025-12-24,CC-400,École C,Entretien,Entretien Pro,138.13,INV-8133,
+TX-00180,2025-12-21,CC-200,École A,Transport,Fournisseur Nord,249.64,INV-1617,PO-66861
+TX-00181,2025-10-25,CC-200,École A,Transport,Transport X,97.65,INV-9825,PO-66861
+TX-00182,2026-01-14,CC-100,École B,Entretien,Papeterie Mauricie,164.81,INV-7911,PO-66861
+TX-00183,2025-09-24,CC-100,Centre administratif,Fournitures,TechQC,92.23,INV-4706,
+TX-00184,2025-10-05,CC-300,École A,Services,Nouveau Fournisseur,399.15,INV-9989,PO-66861
+TX-00185,2025-11-11,CC-100,Centre administratif,IT,Transport X,193.36,INV-5668,PO-66861
+TX-00186,2025-11-23,CC-300,École B,Entretien,Fournisseur Nord,163.21,INV-7963,PO-66861
+TX-00187,2025-10-19,CC-300,École C,Entretien,Entretien Pro,230.59,INV-6385,PO-66861
+TX-00188,2025-11-14,CC-100,École B,Services,Fournisseur Nord,154.44,INV-2031,
+TX-00189,2025-11-22,CC-200,École B,IT,Fournisseur Nord,66.02,INV-6579,
+TX-00190,2025-12-11,CC-200,École B,Fournitures,Services ABC,266.99,INV-4670,PO-66861
+TX-00191,2025-11-26,CC-100,École B,Transport,Entretien Pro,218.63,INV-7735,PO-66861
+TX-00192,2025-10-20,CC-300,École B,Transport,Fournisseur Nord,164.0,INV-5679,PO-66861
+TX-00193,2026-01-12,CC-400,École C,Entretien,Entretien Pro,343.85,INV-6000,PO-66861
+TX-00194,2026-01-15,CC-200,École B,IT,TechQC,400.22,INV-9087,PO-66861
+TX-00195,2025-10-24,CC-300,École C,Fournitures,Fournisseur Nord,89.12,INV-4206,PO-66861
+TX-00196,2025-12-05,CC-400,École C,Transport,TechQC,109.1,INV-7779,PO-66861
+TX-00197,2025-10-14,CC-400,École B,Fournitures,Papeterie Mauricie,495.58,INV-2516,PO-66861
+TX-00198,2026-01-15,CC-400,École A,Entretien,TechQC,455.89,INV-1540,
+TX-00199,2025-10-02,CC-200,École C,Fournitures,Transport X,112.17,INV-6904,PO-66861
+TX-00200,2026-01-04,CC-300,Centre administratif,Services,TechQC,84.14,INV-5076,
+TX-00201,2025-11-30,CC-100,Centre administratif,IT,Nouveau Fournisseur,167.68,INV-6004,PO-66861
+TX-00202,2025-09-24,CC-400,École B,Entretien,Fournisseur Nord,131.13,INV-8007,
+TX-00203,2026-01-05,CC-100,Centre administratif,Entretien,Transport X,64.74,INV-6955,PO-66861
+TX-00204,2025-11-01,CC-100,Centre administratif,Fournitures,Papeterie Mauricie,184.98,INV-5887,PO-66861
+TX-00205,2025-10-23,CC-100,École B,Services,Transport X,78.88,INV-9053,PO-66861
+TX-00206,2025-11-28,CC-100,École A,Services,Entretien Pro,82.54,INV-7000,PO-66861
+TX-00207,2026-01-09,CC-400,École C,Services,Nouveau Fournisseur,460.33,INV-9825,PO-66861
+TX-00208,2025-11-17,CC-400,École A,Fournitures,Services ABC,116.27,INV-9705,PO-66861
+TX-00209,2025-11-27,CC-300,Centre administratif,IT,Papeterie Mauricie,173.04,INV-9207,
+TX-00210,2025-10-06,CC-300,École A,IT,Entretien Pro,272.85,INV-9806,PO-66861
+TX-00211,2025-10-29,CC-200,École A,Transport,Entretien Pro,307.54,INV-2432,PO-66861
+TX-00212,2025-12-08,CC-100,Centre administratif,Transport,Papeterie Mauricie,145.61,INV-8531,PO-66861
+TX-00213,2026-01-12,CC-300,École C,IT,Entretien Pro,186.55,INV-9519,PO-66861
+TX-00214,2025-11-09,CC-300,École B,IT,Papeterie Mauricie,106.0,INV-6146,PO-66861
+TX-00215,2025-12-16,CC-200,École A,Fournitures,Papeterie Mauricie,564.42,INV-2796,
+TX-00216,2025-10-28,CC-300,Centre administratif,Services,Transport X,276.57,INV-3767,PO-66861
+TX-00217,2025-10-07,CC-200,École B,Transport,Papeterie Mauricie,88.49,INV-8268,
+TX-00218,2025-12-07,CC-300,École C,IT,Papeterie Mauricie,181.75,INV-2437,PO-66861
+TX-00219,2025-10-02,CC-400,École A,Entretien,Papeterie Mauricie,288.24,INV-4804,PO-66861
+TX-00220,2025-11-17,CC-100,École A,Entretien,Papeterie Mauricie,247.55,INV-2507,PO-66861
+TX-00221,2025-11-16,CC-200,École C,Transport,Fournisseur Nord,595.24,INV-9962,PO-66861
+TX-00222,2025-10-19,CC-100,École B,Fournitures,Fournisseur Nord,442.31,INV-6763,PO-66861
+TX-00223,2025-10-16,CC-100,Centre administratif,Transport,Transport X,127.67,INV-1193,
+TX-00224,2025-10-01,CC-200,École B,Services,TechQC,171.06,INV-7955,
+TX-00225,2025-09-21,CC-200,École B,Services,TechQC,78.81,INV-2716,PO-66861
+TX-00226,2025-12-31,CC-100,École B,Entretien,Transport X,213.18,INV-8727,
+TX-00227,2025-11-30,CC-100,École A,Entretien,Services ABC,199.97,INV-6145,
+TX-00228,2025-09-28,CC-100,Centre administratif,Entretien,Services ABC,1050.75,INV-9225,
+TX-00229,2025-12-13,CC-400,École C,Fournitures,Services ABC,193.14,INV-2219,PO-66861
+TX-00230,2026-01-18,CC-300,École A,Entretien,Services ABC,46.5,INV-3590,PO-66861
+TX-00231,2025-11-10,CC-200,Centre administratif,Entretien,Transport X,117.11,INV-2638,
+TX-00232,2025-10-20,CC-200,Centre administratif,Services,Papeterie Mauricie,195.01,INV-4009,PO-66861
+TX-00233,2025-10-21,CC-200,École C,Transport,Services ABC,80.13,INV-8816,PO-66861
+TX-00234,2025-10-13,CC-100,École B,Transport,TechQC,103.16,INV-2765,PO-66861
+TX-00235,2025-11-02,CC-200,École B,Transport,Services ABC,142.93,INV-8793,PO-66861
+TX-00236,2026-01-02,CC-400,École B,Fournitures,Fournisseur Nord,226.37,INV-5894,PO-66861
+TX-00237,2025-10-09,CC-100,École C,Fournitures,Transport X,162.8,INV-1071,PO-66861
+TX-00238,2025-11-29,CC-200,École C,Transport,Transport X,101.7,INV-9518,PO-66861
+TX-00239,2025-10-09,CC-200,Centre administratif,Services,Services ABC,302.47,INV-4037,PO-66861
+TX-00240,2025-10-13,CC-400,École B,Transport,TechQC,127.64,INV-7817,PO-66861
+TX-00241,2025-09-24,CC-400,Centre administratif,Transport,Fournisseur Nord,131.03,INV-4603,PO-66861
+TX-00242,2026-01-17,CC-300,École C,Services,Papeterie Mauricie,73.94,INV-4930,PO-66861
+TX-00243,2025-10-07,CC-300,École C,Transport,TechQC,108.75,INV-1811,PO-66861
+TX-00244,2025-11-04,CC-300,École B,Transport,Services ABC,276.9,INV-2431,PO-66861
+TX-00245,2025-11-21,CC-300,Centre administratif,Entretien,Services ABC,63.34,INV-6516,PO-66861
+TX-00246,2025-10-15,CC-200,École B,Services,TechQC,173.08,INV-8584,
+TX-00247,2025-09-26,CC-200,École B,Transport,TechQC,289.03,INV-4915,
+TX-00248,2025-11-18,CC-300,École A,Fournitures,Fournisseur Nord,141.87,INV-9065,PO-66861
+TX-00249,2026-01-08,CC-100,École B,Services,Papeterie Mauricie,471.4714394575277,INV-9110,
+TX-00250,2025-10-23,CC-100,École A,Fournitures,Fournisseur Nord,87.71,INV-7911,PO-66861
+TX-00251,2025-12-22,CC-300,École B,Fournitures,Nouveau Fournisseur,594.76,INV-8075,PO-66861
+TX-00252,2025-12-22,CC-200,Centre administratif,IT,Services ABC,370.81,INV-3628,PO-66861
+TX-00253,2025-12-26,CC-200,École C,Fournitures,Services ABC,211.26,INV-2882,PO-66861
+TX-00254,2025-12-26,CC-400,École C,Fournitures,Services ABC,57.93,INV-4511,PO-66861
+TX-00255,2025-10-01,CC-100,Centre administratif,Entretien,Nouveau Fournisseur,128.59,INV-9261,PO-66861
+TX-00256,2025-12-06,CC-100,École B,Entretien,Services ABC,342.02,INV-6251,PO-66861
+TX-00257,2026-01-06,CC-400,École B,Fournitures,TechQC,551.99,INV-7209,PO-66861
+TX-00258,2025-12-28,CC-200,Centre administratif,Entretien,Nouveau Fournisseur,307.75,INV-9259,PO-66861
+TX-00259,2025-12-02,CC-200,École A,Entretien,Entretien Pro,407.79,INV-8390,
+TX-00260,2025-12-08,CC-300,Centre administratif,Entretien,Fournisseur Nord,122.11,INV-3184,PO-66861
+TX-00261,2025-12-12,CC-400,École A,Transport,TechQC,160.28,INV-8517,PO-66861
+TX-00262,2025-09-27,CC-200,École A,IT,TechQC,181.41,INV-4777,PO-66861
+TX-00263,2025-10-07,CC-200,École C,Fournitures,Transport X,238.65,INV-7812,PO-66861
+TX-00264,2025-11-11,CC-200,Centre administratif,Fournitures,Services ABC,67.11,INV-1541,PO-66861
+TX-00265,2025-09-22,CC-400,École C,Fournitures,Services ABC,334.1,INV-3160,PO-66861
+TX-00266,2025-12-09,CC-400,École A,Fournitures,Fournisseur Nord,428.23,INV-1027,PO-66861
+TX-00267,2026-01-02,CC-100,Centre administratif,Entretien,Fournisseur Nord,85.91,INV-9916,
+TX-00268,2025-12-17,CC-100,École C,Services,TechQC,75.12,INV-3190,PO-66861
+TX-00269,2026-01-08,CC-300,École B,Services,Fournisseur Nord,227.66,INV-7649,PO-66861
+TX-00270,2025-09-26,CC-100,École B,Fournitures,Services ABC,118.47,INV-8280,PO-66861
+TX-00271,2025-12-23,CC-100,École A,Transport,Services ABC,38.82,INV-3339,PO-66861
+TX-00272,2025-11-26,CC-400,École B,Fournitures,Fournisseur Nord,306.61,INV-7077,PO-66861
+TX-00273,2025-12-25,CC-400,École A,Services,Fournisseur Nord,200.56,INV-5284,PO-66861
+TX-00274,2025-09-23,CC-200,École B,Entretien,Entretien Pro,132.98,INV-5290,PO-66861
+TX-00275,2025-12-31,CC-300,École B,Entretien,Papeterie Mauricie,716.04,INV-3276,PO-66861
+TX-00276,2025-11-18,CC-200,École C,Entretien,Services ABC,198.4,INV-4685,PO-66861
+TX-00277,2025-09-26,CC-100,École C,Services,Transport X,111.08,INV-2922,PO-66861
+TX-00278,2025-11-17,CC-400,École B,IT,Fournisseur Nord,193.59,INV-3383,PO-66861
+TX-00279,2025-10-03,CC-100,École B,Fournitures,Services ABC,92.2,INV-4242,PO-66861
+TX-00280,2025-10-03,CC-200,École C,Services,Nouveau Fournisseur,154.68,INV-7893,
+TX-00281,2025-10-18,CC-100,École C,Services,Entretien Pro,233.02,INV-7361,
+TX-00282,2025-10-21,CC-400,Centre administratif,Entretien,TechQC,126.44,INV-5389,PO-66861
+TX-00283,2025-11-10,CC-300,École C,Entretien,Fournisseur Nord,135.22,INV-4043,
+TX-00284,2025-11-10,CC-400,École A,Entretien,Services ABC,536.36,INV-1630,PO-66861
+TX-00285,2025-10-11,CC-200,École C,Services,Fournisseur Nord,316.96,INV-3631,
+TX-00286,2025-11-28,CC-400,École A,Services,Services ABC,305.47,INV-6643,PO-66861
+TX-00287,2025-09-27,CC-300,École B,Entretien,Fournisseur Nord,255.63,INV-8869,PO-66861
+TX-00288,2025-10-05,CC-100,École C,Fournitures,Fournisseur Nord,248.32,INV-9937,PO-66861
+TX-00289,2025-12-05,CC-100,École A,Transport,TechQC,467.21,INV-8389,
+TX-00290,2025-11-30,CC-100,École B,Fournitures,Fournisseur Nord,178.98,INV-1655,PO-66861
+TX-00291,2025-10-25,CC-400,École A,Transport,Fournisseur Nord,605.52,INV-7085,PO-66861
+TX-00292,2025-09-30,CC-400,École B,Transport,Entretien Pro,97.67,INV-9972,PO-66861
+TX-00293,2026-01-07,CC-400,Centre administratif,IT,Services ABC,153.58,INV-1948,
+TX-00294,2026-01-10,CC-400,École C,Entretien,Services ABC,73.99,INV-1895,PO-66861
+TX-00295,2025-12-20,CC-300,École C,Services,Fournisseur Nord,144.97,INV-9282,PO-66861
+TX-00296,2025-11-28,CC-100,École C,Fournitures,Transport X,253.91,INV-3769,PO-66861
+TX-00297,2025-12-30,CC-200,Centre administratif,Fournitures,TechQC,465.59,INV-9735,PO-66861
+TX-00298,2025-11-17,CC-100,Centre administratif,Transport,TechQC,117.78,INV-9787,PO-66861
+TX-00299,2025-11-15,CC-400,École A,IT,TechQC,181.9,INV-5393,PO-66861
+TX-00300,2025-09-26,CC-100,Centre administratif,Services,Fournisseur Nord,143.53,INV-9748,PO-66861
+TX-00301,2025-10-21,CC-400,École B,IT,Services ABC,112.16,INV-5690,PO-66861
+TX-00302,2025-12-19,CC-100,Centre administratif,Entretien,TechQC,83.67,INV-2661,
+TX-00303,2025-10-16,CC-200,École A,Entretien,Entretien Pro,188.56,INV-6387,
+TX-00304,2025-10-14,CC-200,École B,Fournitures,Transport X,58.8,INV-7482,
+TX-00305,2025-10-29,CC-300,École B,IT,TechQC,194.78,INV-6242,
+TX-00306,2025-10-29,CC-300,Centre administratif,IT,Papeterie Mauricie,183.76,INV-6513,
+TX-00307,2025-12-12,CC-400,École B,Transport,Fournisseur Nord,118.21,INV-4120,PO-66861
+TX-00308,2025-10-24,CC-300,École C,Services,Entretien Pro,93.96,INV-4581,PO-66861
+TX-00309,2026-01-02,CC-100,École B,Services,Fournisseur Nord,73.71,INV-1597,PO-66861
+TX-00310,2025-11-04,CC-100,École A,IT,Fournisseur Nord,611.77,INV-8052,PO-66861
+TX-00311,2025-09-30,CC-200,École C,Transport,Transport X,75.77,INV-9338,
+TX-00312,2025-09-24,CC-100,Centre administratif,Entretien,Transport X,498.95,INV-6710,PO-66861
+TX-00313,2025-12-14,CC-100,Centre administratif,Fournitures,Transport X,267.76,INV-4205,PO-66861
+TX-00314,2025-12-10,CC-100,École A,Entretien,Papeterie Mauricie,143.08,INV-3025,PO-66861
+TX-00315,2025-11-05,CC-400,Centre administratif,IT,Fournisseur Nord,85.45,INV-9129,
+TX-00316,2025-12-02,CC-200,École C,Entretien,Fournisseur Nord,356.96,INV-5411,PO-66861
+TX-00317,2025-10-23,CC-300,École B,Fournitures,Entretien Pro,557.95,INV-8946,PO-66861
+TX-00318,2025-12-25,CC-100,École C,Services,Nouveau Fournisseur,138.29,INV-7384,PO-66861
+TX-00319,2025-12-29,CC-100,École C,Entretien,Services ABC,149.28,INV-2936,
+TX-00320,2026-01-12,CC-400,Centre administratif,Services,Entretien Pro,359.08,INV-6593,PO-66861
+TX-00321,2025-11-23,CC-200,École B,Transport,Papeterie Mauricie,225.49,INV-2453,PO-66861
+TX-00322,2025-12-24,CC-200,École C,Fournitures,Services ABC,665.12,INV-5886,
+TX-00323,2025-12-14,CC-100,École A,Entretien,Papeterie Mauricie,125.14,INV-3123,PO-66861
+TX-00324,2025-10-01,CC-100,Centre administratif,Services,Fournisseur Nord,257.88,INV-7637,PO-66861
+TX-00325,2025-10-13,CC-100,École B,Entretien,Papeterie Mauricie,80.39,INV-6302,
+TX-00326,2025-10-10,CC-300,École A,Fournitures,Services ABC,707.92,INV-2212,PO-66861
+TX-00327,2025-11-08,CC-100,Centre administratif,Entretien,Transport X,112.76,INV-4698,
+TX-00328,2026-01-05,CC-400,École A,IT,Papeterie Mauricie,43.16,INV-1386,PO-66861
+TX-00329,2025-10-21,CC-200,École A,Fournitures,Entretien Pro,167.04,INV-9670,PO-66861
+TX-00330,2025-11-07,CC-400,École A,Fournitures,Entretien Pro,165.57,INV-1295,
+TX-00331,2025-10-01,CC-200,École B,IT,Services ABC,629.62,INV-5234,PO-66861
+TX-00332,2025-11-22,CC-300,École C,Fournitures,Services ABC,145.44,INV-6584,PO-66861
+TX-00333,2025-12-29,CC-300,École C,Entretien,Entretien Pro,179.79,INV-3334,PO-66861
+TX-00334,2025-11-08,CC-200,École B,IT,Papeterie Mauricie,266.6,INV-4909,PO-66861
+TX-00335,2025-11-25,CC-100,Centre administratif,Transport,Fournisseur Nord,508.3,INV-3815,PO-66861
+TX-00336,2025-10-31,CC-200,École A,IT,Fournisseur Nord,173.97,INV-8521,
+TX-00337,2025-12-04,CC-200,École A,Fournitures,Nouveau Fournisseur,498.76,INV-7387,PO-66861
+TX-00338,2025-12-13,CC-200,École A,Entretien,TechQC,253.85,INV-9742,
+TX-00339,2026-01-03,CC-100,École A,Entretien,Fournisseur Nord,149.52,INV-8501,PO-66861
+TX-00340,2025-09-25,CC-400,École C,Services,Papeterie Mauricie,190.64,INV-2007,
+TX-00341,2025-10-20,CC-200,École C,IT,Papeterie Mauricie,184.68,INV-8807,PO-66861
+TX-00342,2025-11-24,CC-400,École B,Fournitures,Papeterie Mauricie,99.94,INV-4409,
+TX-00343,2025-12-21,CC-300,École C,Services,Entretien Pro,398.97,INV-4164,PO-66861
+TX-00344,2025-11-04,CC-200,Centre administratif,Entretien,Entretien Pro,73.65,INV-4775,
+TX-00345,2025-11-30,CC-300,Centre administratif,Fournitures,Fournisseur Nord,388.1,INV-5779,PO-66861
+TX-00346,2025-11-03,CC-400,École B,Services,Fournisseur Nord,337.1,INV-5917,PO-66861
+TX-00347,2026-01-08,CC-100,École C,IT,Papeterie Mauricie,170.63,INV-1227,PO-66861
+TX-00348,2025-12-27,CC-300,Centre administratif,IT,Entretien Pro,110.22,INV-9184,
+TX-00349,2025-10-22,CC-200,École B,Entretien,TechQC,156.46,INV-4715,PO-66861
+TX-00350,2026-01-11,CC-300,Centre administratif,Fournitures,Transport X,246.49,INV-6399,PO-66861
+TX-00351,2025-10-29,CC-200,École C,Transport,TechQC,293.83,INV-3309,PO-66861
+TX-00352,2025-11-30,CC-200,École B,Fournitures,Services ABC,218.44,INV-3743,PO-66861
+TX-00353,2026-01-18,CC-200,École B,Transport,Transport X,345.46,INV-6741,PO-66861
+TX-00354,2025-10-19,CC-100,École B,Transport,Fournisseur Nord,126.17,INV-6966,
+TX-00355,2025-10-27,CC-300,Centre administratif,Services,Transport X,211.13,INV-5274,PO-66861
+TX-00356,2025-10-13,CC-100,École A,IT,Services ABC,65.4,INV-3961,PO-66861
+TX-00357,2025-10-03,CC-400,École B,Services,Papeterie Mauricie,297.78,INV-1221,
+TX-00358,2025-10-23,CC-400,École B,Transport,Nouveau Fournisseur,280.35,INV-5996,PO-66861
+TX-00359,2025-10-10,CC-100,École A,IT,TechQC,138.36,INV-1620,
+TX-00360,2026-01-05,CC-400,École B,Transport,Fournisseur Nord,385.68,INV-1887,PO-66861
+TX-00361,2025-09-30,CC-200,École C,Fournitures,Papeterie Mauricie,284.15,INV-3366,PO-66861
+TX-00362,2025-10-01,CC-400,École B,Transport,TechQC,29.06,INV-6075,PO-66861
+TX-00363,2025-10-27,CC-300,École A,Services,Fournisseur Nord,186.03,INV-1220,PO-66861
+TX-00364,2025-10-14,CC-400,École A,Fournitures,Services ABC,70.4,INV-5306,PO-66861
+TX-00365,2025-10-22,CC-400,École B,IT,Fournisseur Nord,362.61,INV-5725,
+TX-00366,2025-10-05,CC-400,École B,Fournitures,TechQC,914.06,INV-6808,
+TX-00367,2025-10-04,CC-200,École B,Fournitures,Papeterie Mauricie,129.41,INV-9253,PO-66861
+TX-00368,2025-11-17,CC-200,École A,Services,Papeterie Mauricie,190.28,INV-6099,
+TX-00369,2025-10-13,CC-200,École B,Fournitures,Services ABC,153.98,INV-3336,
+TX-00370,2025-10-01,CC-400,Centre administratif,Transport,TechQC,227.7,INV-6154,PO-66861
+TX-00371,2025-12-14,CC-100,École B,IT,Fournisseur Nord,275.6,INV-9196,PO-66861
+TX-00372,2026-01-13,CC-100,École C,Services,Entretien Pro,418.5,INV-7634,PO-66861
+TX-00373,2025-12-29,CC-100,École C,Entretien,Nouveau Fournisseur,133.57,INV-3712,
+TX-00374,2026-01-15,CC-300,École A,Fournitures,Papeterie Mauricie,503.49,INV-2200,PO-66861
+TX-00375,2025-11-27,CC-200,École C,Entretien,Papeterie Mauricie,98.94,INV-5345,PO-66861
+TX-00376,2026-01-16,CC-100,École B,Transport,Entretien Pro,217.05,INV-7763,PO-66861
+TX-00377,2025-12-18,CC-200,École B,IT,Services ABC,384.94,INV-6360,PO-66861
+TX-00378,2025-12-19,CC-400,École B,Transport,Transport X,288.18,INV-6613,PO-66861
+TX-00379,2025-10-26,CC-200,École A,Entretien,Services ABC,98.49,INV-3056,PO-66861
+TX-00380,2025-12-20,CC-400,École A,Services,Transport X,114.86,INV-7196,PO-66861
+TX-00381,2025-09-27,CC-200,École C,Fournitures,Services ABC,134.22,INV-6667,
+TX-00382,2025-12-27,CC-100,École B,Entretien,TechQC,175.34,INV-4595,PO-66861
+TX-00383,2025-09-24,CC-100,École A,IT,Entretien Pro,382.04,INV-7417,PO-66861
+TX-00384,2025-11-11,CC-400,École A,Entretien,Fournisseur Nord,78.28,INV-1766,PO-66861
+TX-00385,2025-12-20,CC-200,École C,Services,Transport X,245.51,INV-2393,PO-66861
+TX-00386,2026-01-14,CC-400,École A,Fournitures,TechQC,269.48,INV-9297,PO-66861
+TX-00387,2025-12-13,CC-300,Centre administratif,Transport,Papeterie Mauricie,260.57,INV-5291,PO-66861
+TX-00388,2025-11-09,CC-100,École C,Transport,Services ABC,245.45,INV-8441,PO-66861
+TX-00389,2026-01-05,CC-300,École C,Transport,Fournisseur Nord,486.34,INV-6500,
+TX-00390,2025-12-30,CC-300,École B,Services,Services ABC,248.91,INV-9783,
+TX-00391,2026-01-05,CC-100,École A,Entretien,TechQC,316.41,INV-7186,PO-66861
+TX-00392,2025-10-29,CC-200,École C,Services,Fournisseur Nord,261.47,INV-5142,PO-66861
+TX-00393,2026-01-08,CC-200,École B,Transport,TechQC,581.45,INV-9628,PO-66861
+TX-00394,2026-01-16,CC-300,École B,Fournitures,Nouveau Fournisseur,73.82,INV-8961,
+TX-00395,2025-11-25,CC-300,École C,Transport,Nouveau Fournisseur,583.97,INV-9127,PO-66861
+TX-00396,2025-12-12,CC-400,École C,Fournitures,Entretien Pro,152.98,INV-8842,PO-66861
+TX-00397,2025-11-11,CC-100,École A,Transport,Transport X,151.04,INV-4058,PO-66861
+TX-00398,2025-09-28,CC-300,École B,Fournitures,Fournisseur Nord,96.53,INV-5948,PO-66861
+TX-00399,2025-10-08,CC-100,École C,Services,Nouveau Fournisseur,75.33,INV-9648,PO-66861
+TX-00400,2025-11-15,CC-100,École B,Fournitures,Services ABC,141.42,INV-9103,PO-66861
+TX-00401,2025-11-02,CC-200,École A,Fournitures,Entretien Pro,115.96,INV-5438,
+TX-00402,2025-10-13,CC-300,École B,IT,Entretien Pro,249.94,INV-8331,PO-66861
+TX-00403,2025-11-27,CC-100,École B,Entretien,TechQC,69.62,INV-7028,PO-66861
+TX-00404,2025-11-01,CC-300,École B,Fournitures,TechQC,459.69,INV-1923,PO-66861
+TX-00405,2025-12-24,CC-400,École A,Transport,Services ABC,216.32,INV-6620,PO-66861
+TX-00406,2025-11-06,CC-100,Centre administratif,Entretien,Papeterie Mauricie,154.29,INV-2203,PO-66861
+TX-00407,2025-12-21,CC-400,École C,Entretien,Services ABC,114.31,INV-9193,PO-66861
+TX-00408,2025-12-27,CC-100,École A,Entretien,Fournisseur Nord,108.67,INV-4666,
+TX-00409,2025-10-19,CC-400,Centre administratif,Fournitures,Fournisseur Nord,86.96,INV-2423,
+TX-00410,2025-11-11,CC-200,École A,Services,Transport X,127.25,INV-5795,PO-66861
+TX-00411,2025-12-04,CC-200,École B,Fournitures,Entretien Pro,181.99,INV-1827,
+TX-00412,2026-01-14,CC-100,École B,IT,Fournisseur Nord,161.53,INV-6873,
+TX-00413,2025-12-21,CC-300,Centre administratif,Services,Fournisseur Nord,72.28,INV-8456,PO-66861
+TX-00414,2025-10-14,CC-100,Centre administratif,Entretien,Services ABC,152.51,INV-6078,PO-66861
+TX-00415,2025-11-23,CC-100,École C,Services,Fournisseur Nord,101.44,INV-3908,
+TX-00416,2025-09-25,CC-300,Centre administratif,Fournitures,Services ABC,201.12,INV-8883,
+TX-00417,2025-10-02,CC-300,Centre administratif,Services,TechQC,609.13,INV-1460,PO-66861
+TX-00418,2025-10-08,CC-400,École C,Transport,Papeterie Mauricie,272.13,INV-8205,PO-66861
+TX-00419,2026-01-17,CC-300,Centre administratif,Transport,Papeterie Mauricie,147.89,INV-7508,PO-66861
+TX-00420,2026-01-12,CC-200,École B,Transport,Services ABC,63.04,INV-1922,PO-66861
+TX-00421,2025-11-10,CC-300,École B,Transport,TechQC,72.27,INV-9916,PO-66861
+TX-00422,2025-12-09,CC-300,École C,Services,Services ABC,60.56,INV-4052,PO-66861
+TX-00423,2025-10-09,CC-400,Centre administratif,Fournitures,Papeterie Mauricie,290.58,INV-9637,
+TX-00424,2025-12-11,CC-400,Centre administratif,Services,Papeterie Mauricie,110.24,INV-8990,PO-66861
+TX-00425,2025-12-31,CC-400,Centre administratif,Transport,Entretien Pro,188.8,INV-2492,PO-66861
+TX-00426,2026-01-05,CC-300,École A,Fournitures,Services ABC,120.99,INV-7795,
+TX-00427,2025-12-13,CC-400,École B,Services,Transport X,192.34,INV-6142,PO-66861
+TX-00428,2025-11-04,CC-300,École C,IT,Services ABC,450.83,INV-1141,
+TX-00429,2026-01-03,CC-300,Centre administratif,Fournitures,Entretien Pro,116.14,INV-4368,
+TX-00430,2025-10-15,CC-100,École C,Fournitures,Papeterie Mauricie,145.24,INV-6640,
+TX-00431,2025-12-13,CC-200,Centre administratif,Entretien,Papeterie Mauricie,107.33,INV-2073,PO-66861
+TX-00432,2025-12-12,CC-400,École B,Transport,Entretien Pro,320.05,INV-2136,PO-66861
+TX-00433,2025-10-31,CC-300,École C,Services,TechQC,93.06,INV-5477,
+TX-00434,2025-10-07,CC-100,École A,Entretien,Fournisseur Nord,86.8,INV-5529,PO-66861
+TX-00435,2025-11-27,CC-100,École B,Fournitures,Fournisseur Nord,73.55,INV-9299,PO-66861
+TX-00436,2025-10-15,CC-100,École C,Services,Nouveau Fournisseur,101.59,INV-9946,PO-66861
+TX-00437,2025-12-13,CC-100,École A,Entretien,Fournisseur Nord,246.18,INV-8632,PO-66861
+TX-00438,2026-01-03,CC-300,École A,Services,Services ABC,962.88,INV-1676,PO-66861
+TX-00439,2025-10-11,CC-200,École A,Fournitures,Entretien Pro,94.92,INV-6199,PO-66861
+TX-00440,2025-10-18,CC-300,École B,Entretien,Fournisseur Nord,336.47,INV-8411,PO-66861
+TX-00441,2025-10-20,CC-300,École B,Entretien,Fournisseur Nord,213.41,INV-5689,PO-66861
+TX-00442,2025-10-05,CC-400,École C,Transport,Services ABC,88.56,INV-5352,
+TX-00443,2025-11-20,CC-400,École C,Services,Fournisseur Nord,151.43,INV-1401,PO-66861
+TX-00444,2025-12-26,CC-200,Centre administratif,Transport,Papeterie Mauricie,155.8,INV-9808,PO-66861
+TX-00445,2025-11-09,CC-400,École C,Services,TechQC,115.7,INV-5460,PO-66861
+TX-00446,2025-11-11,CC-400,École A,Services,Services ABC,635.81,INV-8735,PO-66861
+TX-00447,2025-12-03,CC-100,École B,IT,Fournisseur Nord,52.51,INV-5538,PO-66861
+TX-00448,2025-11-03,CC-300,École A,IT,Transport X,232.22,INV-1583,PO-66861
+TX-00449,2025-12-18,CC-200,École C,Services,Transport X,224.86,INV-2891,
+TX-00450,2025-11-06,CC-400,École C,Services,TechQC,124.37,INV-6789,
+TX-00451,2025-10-15,CC-300,Centre administratif,Transport,Fournisseur Nord,199.77,INV-3251,
+TX-00452,2026-01-07,CC-200,Centre administratif,Transport,TechQC,320.68,INV-8741,
+TX-00453,2025-11-25,CC-200,Centre administratif,Fournitures,TechQC,200.19,INV-4419,
+TX-00454,2025-10-31,CC-100,École A,Services,Papeterie Mauricie,237.76,INV-3512,PO-66861
+TX-00455,2026-01-12,CC-200,École A,Transport,Entretien Pro,284.4,INV-4097,PO-66861
+TX-00456,2025-11-04,CC-100,École C,Fournitures,Papeterie Mauricie,48.38,INV-7342,PO-66861
+TX-00457,2025-10-01,CC-400,Centre administratif,IT,Papeterie Mauricie,473.88,INV-3171,PO-66861
+TX-00458,2025-10-12,CC-300,École A,Entretien,Fournisseur Nord,797.03,INV-3288,PO-66861
+TX-00459,2025-10-28,CC-300,Centre administratif,IT,TechQC,342.93,INV-9445,PO-66861
+TX-00460,2025-10-14,CC-200,École C,IT,Transport X,350.33,INV-2847,PO-66861
+TX-00461,2025-12-06,CC-300,École C,Entretien,Transport X,72.58,INV-4588,PO-66861
+TX-00462,2025-12-10,CC-200,École A,Entretien,Services ABC,167.84,INV-3989,PO-66861
+TX-00463,2026-01-08,CC-400,École B,Services,Nouveau Fournisseur,149.7,INV-4001,PO-66861
+TX-00464,2025-10-24,CC-200,École C,Services,Transport X,123.76,INV-3637,PO-66861
+TX-00465,2025-12-12,CC-200,École C,Services,Papeterie Mauricie,339.87,INV-2080,PO-66861
+TX-00466,2025-10-06,CC-100,École B,Services,Papeterie Mauricie,107.5,INV-9660,
+TX-00467,2025-11-24,CC-300,École C,IT,Transport X,166.57,INV-9833,PO-66861
+TX-00468,2025-10-03,CC-200,École C,Fournitures,Fournisseur Nord,52.43,INV-3114,
+TX-00469,2026-01-02,CC-200,École C,Fournitures,TechQC,163.53,INV-9288,PO-66861
+TX-00470,2025-12-30,CC-200,École B,Services,Transport X,192.2,INV-4820,PO-66861
+TX-00471,2025-12-08,CC-400,Centre administratif,IT,Papeterie Mauricie,114.65,INV-8171,PO-66861
+TX-00472,2026-01-15,CC-400,École A,Services,Entretien Pro,113.53,INV-5371,
+TX-00473,2025-11-20,CC-100,École A,IT,Papeterie Mauricie,617.81,INV-3937,PO-66861
+TX-00474,2025-11-01,CC-100,École A,Fournitures,Papeterie Mauricie,82.57,INV-7219,
+TX-00475,2025-10-31,CC-300,École A,Transport,Services ABC,91.57,INV-4707,PO-66861
+TX-00476,2025-12-24,CC-400,École B,Services,Entretien Pro,107.14,INV-9728,PO-66861
+TX-00477,2025-12-30,CC-300,École C,Services,Services ABC,395.14,INV-9340,PO-66861
+TX-00478,2025-11-12,CC-400,École A,Services,Transport X,710.52,INV-6524,PO-66861
+TX-00479,2025-11-04,CC-400,École B,Services,Papeterie Mauricie,224.96,INV-6560,PO-66861
+TX-00480,2025-09-27,CC-200,École A,Entretien,Entretien Pro,113.72,INV-8744,
+TX-00481,2025-10-03,CC-200,Centre administratif,IT,Entretien Pro,137.27,INV-8982,PO-66861
+TX-00482,2025-12-04,CC-400,École C,Transport,Fournisseur Nord,362.18,INV-2182,PO-66861
+TX-00483,2025-12-30,CC-300,École C,IT,Nouveau Fournisseur,140.37,INV-1965,
+TX-00484,2025-12-19,CC-300,École B,Entretien,TechQC,466.11,INV-6951,PO-66861
+TX-00485,2025-10-05,CC-100,École C,Fournitures,Fournisseur Nord,455.22,INV-9278,PO-66861
+TX-00486,2025-11-25,CC-200,Centre administratif,Fournitures,Papeterie Mauricie,189.74,INV-2551,
+TX-00487,2025-09-21,CC-400,Centre administratif,Fournitures,Fournisseur Nord,275.89,INV-8549,
+TX-00488,2025-11-01,CC-400,École B,Fournitures,TechQC,295.11,INV-8840,
+TX-00489,2025-11-08,CC-300,École B,Services,Services ABC,497.82,INV-6151,PO-66861
+TX-00490,2026-01-06,CC-400,École C,Entretien,Papeterie Mauricie,91.52,INV-6359,
+TX-00491,2025-11-09,CC-400,École C,Fournitures,Services ABC,390.64,INV-6884,PO-66861
+TX-00492,2025-12-04,CC-100,École C,Fournitures,TechQC,142.04,INV-2225,PO-66861
+TX-00493,2025-10-09,CC-300,École A,Services,Entretien Pro,110.05,INV-3293,
+TX-00494,2026-01-02,CC-400,Centre administratif,Fournitures,Entretien Pro,193.78,INV-8650,PO-66861
+TX-00495,2025-12-26,CC-200,École A,IT,Services ABC,157.7,INV-6333,PO-66861
+TX-00496,2025-10-31,CC-100,École C,Transport,Papeterie Mauricie,456.82267631645243,INV-5724,
+TX-00497,2025-10-29,CC-400,Centre administratif,IT,Fournisseur Nord,64.18,INV-7180,PO-66861
+TX-00498,2025-10-11,CC-100,École A,Services,Papeterie Mauricie,98.26,INV-5369,PO-66861
+TX-00499,2025-11-17,CC-100,Centre administratif,Entretien,Nouveau Fournisseur,652.3,INV-9442,PO-66861
+TX-00500,2025-12-04,CC-200,École B,Fournitures,Fournisseur Nord,649.15,INV-1730,PO-66861
+TX-00501,2025-12-13,CC-200,Centre administratif,Entretien,Entretien Pro,276.6,INV-7155,PO-66861
+TX-00502,2025-12-05,CC-200,École A,IT,TechQC,391.84,INV-9161,
+TX-00503,2025-10-31,CC-400,Centre administratif,Entretien,Services ABC,129.55,INV-5725,PO-66861
+TX-00504,2025-11-15,CC-200,École C,IT,Transport X,172.41,INV-5624,PO-66861
+TX-00505,2025-12-14,CC-100,École C,Transport,Services ABC,217.85,INV-9079,PO-66861
+TX-00506,2025-12-24,CC-200,École A,Fournitures,Entretien Pro,89.76,INV-8780,
+TX-00507,2025-10-25,CC-200,École B,Services,Fournisseur Nord,95.25,INV-4324,PO-66861
+TX-00508,2025-12-20,CC-200,École C,Transport,Fournisseur Nord,193.09,INV-1677,PO-66861
+TX-00509,2025-12-24,CC-400,École A,Services,Transport X,147.2,INV-9631,PO-66861
+TX-00510,2025-12-10,CC-400,École A,Transport,Papeterie Mauricie,90.8,INV-7116,
+TX-00511,2025-10-08,CC-300,École C,Services,Fournisseur Nord,233.05,INV-9504,
+TX-00512,2025-11-25,CC-400,Centre administratif,Entretien,Papeterie Mauricie,152.76,INV-4378,PO-66861
+TX-00513,2025-11-08,CC-100,École A,Entretien,Services ABC,352.09,INV-6558,PO-66861
+TX-00514,2026-01-09,CC-200,École A,Fournitures,TechQC,180.66,INV-5828,PO-66861
+TX-00515,2025-12-08,CC-400,École B,IT,Transport X,149.13,INV-4296,PO-66861
+TX-00516,2025-10-20,CC-200,École C,Services,Entretien Pro,196.96,INV-6618,PO-66861
+TX-00517,2025-10-18,CC-300,École B,Services,Fournisseur Nord,162.1,INV-5107,
+TX-00518,2025-11-10,CC-300,École C,Transport,TechQC,117.42,INV-8431,
+TX-00519,2025-10-05,CC-200,Centre administratif,Services,Nouveau Fournisseur,195.43,INV-2931,PO-66861
+TX-00520,2025-12-14,CC-100,École B,Fournitures,Papeterie Mauricie,295.04,INV-9308,PO-66861
+TX-00521,2025-12-30,CC-100,École C,Services,Transport X,275.95,INV-6606,PO-66861
+TX-00522,2026-01-09,CC-200,École C,Entretien,Fournisseur Nord,418.24,INV-2500,PO-66861
+TX-00523,2025-12-26,CC-200,Centre administratif,IT,Entretien Pro,60.31,INV-1478,PO-66861
+TX-00524,2025-10-19,CC-300,École B,Entretien,TechQC,140.4,INV-8735,
+TX-00525,2025-10-02,CC-300,École A,IT,Entretien Pro,138.45,INV-7080,PO-66861
+TX-00526,2026-01-03,CC-100,École B,Services,Transport X,202.68,INV-2051,PO-66861
+TX-00527,2025-11-19,CC-200,École A,IT,Entretien Pro,135.11,INV-8764,PO-66861
+TX-00528,2026-01-03,CC-400,École B,IT,Fournisseur Nord,129.86,INV-1097,PO-66861
+TX-00529,2025-10-09,CC-400,Centre administratif,Services,Transport X,301.55,INV-3867,PO-66861
+TX-00530,2026-01-03,CC-300,École A,Services,Services ABC,203.52,INV-3710,PO-66861
+TX-00531,2025-11-03,CC-200,École A,Services,Services ABC,84.93,INV-6065,PO-66861
+TX-00532,2026-01-09,CC-200,École C,Entretien,Services ABC,431.57,INV-3561,PO-66861
+TX-00533,2025-10-22,CC-200,École A,Entretien,TechQC,346.5,INV-8719,PO-66861
+TX-00534,2025-10-02,CC-100,École A,Services,TechQC,124.83,INV-7939,PO-66861
+TX-00535,2025-10-23,CC-100,École C,Services,Entretien Pro,311.17,INV-4034,PO-66861
+TX-00536,2025-12-17,CC-300,École A,Fournitures,Fournisseur Nord,112.41,INV-6042,
+TX-00537,2025-10-09,CC-200,École C,IT,Services ABC,376.8,INV-1868,PO-66861
+TX-00538,2025-12-13,CC-200,École A,Fournitures,Papeterie Mauricie,157.34,INV-4493,PO-66861
+TX-00539,2025-10-20,CC-200,École A,Fournitures,Transport X,107.57,INV-2380,
+TX-00540,2025-10-11,CC-400,Centre administratif,Transport,TechQC,142.24,INV-8115,
+TX-00541,2025-11-21,CC-300,École C,Services,Papeterie Mauricie,110.19,INV-2927,
+TX-00542,2025-11-05,CC-300,École C,Fournitures,Transport X,205.39,INV-9421,
+TX-00543,2025-10-08,CC-300,École C,Fournitures,TechQC,203.12,INV-7696,
+TX-00544,2025-12-27,CC-200,École B,Entretien,Services ABC,185.54,INV-6771,PO-66861
+TX-00545,2026-01-16,CC-200,École C,Fournitures,Fournisseur Nord,126.24,INV-4813,PO-66861
+TX-00546,2025-11-27,CC-400,École C,IT,Papeterie Mauricie,16.78,INV-6876,PO-66861
+TX-00547,2025-12-28,CC-300,École A,Transport,Entretien Pro,192.55,INV-4639,PO-66861
+TX-00548,2025-10-04,CC-300,Centre administratif,Transport,TechQC,52.85,INV-8754,PO-66861
+TX-00549,2025-10-06,CC-100,École C,Entretien,Fournisseur Nord,212.45,INV-8303,PO-66861
+TX-00550,2025-12-04,CC-100,École C,IT,Papeterie Mauricie,378.05,INV-3634,
+TX-00551,2025-12-12,CC-100,Centre administratif,Transport,Papeterie Mauricie,216.59,INV-9495,PO-66861
+TX-00552,2025-10-25,CC-200,École C,Transport,TechQC,140.73,INV-9961,PO-66861
+TX-00553,2025-11-25,CC-200,Centre administratif,Fournitures,TechQC,161.27,INV-2559,PO-66861
+TX-00554,2026-01-07,CC-200,École B,Entretien,Entretien Pro,166.25,INV-2585,PO-66861
+TX-00555,2025-10-31,CC-200,École A,IT,Services ABC,126.85,INV-1127,PO-66861
+TX-00556,2025-10-23,CC-400,École C,IT,Papeterie Mauricie,124.03,INV-1407,PO-66861
+TX-00557,2026-01-10,CC-400,Centre administratif,Services,TechQC,99.43,INV-1922,PO-66861
+TX-00558,2025-10-17,CC-200,Centre administratif,Transport,Entretien Pro,392.41,INV-8407,PO-66861
+TX-00559,2025-11-15,CC-300,École C,IT,Transport X,179.45,INV-7979,PO-66861
+TX-00560,2025-10-11,CC-200,École C,Services,Papeterie Mauricie,337.5,INV-2569,PO-66861
+TX-00561,2025-10-08,CC-400,Centre administratif,Entretien,Transport X,154.08,INV-7793,PO-66861
+TX-00562,2025-10-30,CC-400,École B,Fournitures,Papeterie Mauricie,189.98,INV-4019,PO-66861
+TX-00563,2025-12-09,CC-400,Centre administratif,Services,Nouveau Fournisseur,227.18,INV-4355,PO-66861
+TX-00564,2025-12-05,CC-200,Centre administratif,Services,Services ABC,244.9,INV-5617,PO-66861
+TX-00565,2025-10-24,CC-200,Centre administratif,Transport,Fournisseur Nord,310.23,INV-6545,
+TX-00566,2026-01-11,CC-400,École A,Services,Entretien Pro,211.84,INV-2000,
+TX-00567,2025-12-22,CC-200,École B,Transport,Services ABC,116.98,INV-9073,
+TX-00568,2025-11-17,CC-100,École A,Fournitures,Entretien Pro,109.18,INV-4813,PO-66861
+TX-00569,2025-09-27,CC-200,École B,Fournitures,TechQC,532.97,INV-5090,PO-66861
+TX-00570,2025-10-20,CC-200,Centre administratif,Entretien,Papeterie Mauricie,151.11,INV-4184,PO-66861
+TX-00571,2025-10-13,CC-100,Centre administratif,Transport,Fournisseur Nord,150.02,INV-8343,
+TX-00572,2025-12-27,CC-100,Centre administratif,Services,Transport X,469.78,INV-1771,PO-66861
+TX-00573,2025-12-16,CC-200,École A,Fournitures,Fournisseur Nord,367.64,INV-1306,
+TX-00574,2025-12-18,CC-400,École A,Transport,Nouveau Fournisseur,359.05,INV-6426,PO-66861
+TX-00575,2025-10-21,CC-200,École C,Transport,Entretien Pro,139.83,INV-8799,PO-66861
+TX-00576,2025-11-15,CC-300,École A,Fournitures,Services ABC,836.79,INV-5058,PO-66861
+TX-00577,2025-12-24,CC-200,Centre administratif,Transport,Fournisseur Nord,234.03,INV-2865,
+TX-00578,2025-10-21,CC-100,École A,Transport,Entretien Pro,258.67,INV-2437,PO-66861
+TX-00579,2025-11-03,CC-100,École C,IT,Papeterie Mauricie,162.19,INV-5001,PO-66861
+TX-00580,2025-10-03,CC-100,École C,IT,Fournisseur Nord,72.29,INV-8091,PO-66861
+TX-00581,2025-11-12,CC-100,École B,Services,Papeterie Mauricie,76.13,INV-9662,PO-66861
+TX-00582,2026-01-03,CC-200,École A,Fournitures,Services ABC,236.17,INV-4690,
+TX-00583,2025-10-04,CC-300,Centre administratif,Fournitures,Papeterie Mauricie,233.85,INV-4357,PO-66861
+TX-00584,2025-12-27,CC-100,École C,Entretien,TechQC,155.09,INV-1231,PO-66861
+TX-00585,2026-01-12,CC-400,École C,Fournitures,Entretien Pro,84.64,INV-8697,
+TX-00586,2025-10-15,CC-200,École C,Fournitures,Transport X,71.02,INV-8913,PO-66861
+TX-00587,2025-11-25,CC-400,École C,Fournitures,Fournisseur Nord,146.48,INV-2567,PO-66861
+TX-00588,2025-11-02,CC-300,École A,Services,Papeterie Mauricie,70.35,INV-4682,PO-66861
+TX-00589,2026-01-03,CC-200,École B,Transport,Papeterie Mauricie,325.15,INV-2502,PO-66861
+TX-00590,2025-10-24,CC-200,Centre administratif,IT,Nouveau Fournisseur,536.84,INV-1826,PO-66861
+TX-00591,2025-12-01,CC-200,École A,Transport,Fournisseur Nord,1140.1,INV-8228,PO-66861
+TX-00592,2025-09-21,CC-100,École B,Services,Papeterie Mauricie,320.83,INV-3599,
+TX-00593,2025-11-03,CC-300,Centre administratif,IT,Entretien Pro,123.3,INV-8904,PO-66861
+TX-00594,2025-09-28,CC-200,École C,Entretien,Papeterie Mauricie,102.87,INV-3295,PO-66861
+TX-00595,2025-10-15,CC-200,École C,Fournitures,Services ABC,19.23,INV-2467,
+TX-00596,2025-10-09,CC-100,École B,Services,TechQC,123.14,INV-1395,PO-66861
+TX-00597,2026-01-08,CC-300,École B,Transport,Services ABC,161.57,INV-4414,PO-66861
+TX-00598,2025-10-17,CC-400,École B,Services,Entretien Pro,340.04,INV-3977,
+TX-00599,2025-11-07,CC-300,Centre administratif,IT,Fournisseur Nord,269.76,INV-3658,PO-66861
+TX-00600,2025-12-02,CC-100,École B,IT,Services ABC,265.72,INV-2517,PO-66861
+TX-00601,2025-12-12,CC-100,École C,Entretien,Fournisseur Nord,208.27,INV-1812,
+TX-00602,2025-11-03,CC-300,École A,Entretien,Transport X,278.55,INV-2922,PO-66861
+TX-00603,2025-12-26,CC-200,Centre administratif,Fournitures,Services ABC,464.49,INV-6710,PO-66861
+TX-00604,2025-12-27,CC-200,École B,Entretien,Entretien Pro,90.72,INV-7067,PO-66861
+TX-00605,2025-10-06,CC-400,Centre administratif,IT,Entretien Pro,134.66,INV-1889,PO-66861
+TX-00606,2025-10-19,CC-300,École B,Services,Entretien Pro,73.51,INV-2424,PO-66861
+TX-00607,2025-11-09,CC-200,École C,Services,Services ABC,519.12,INV-6407,PO-66861
+TX-00608,2025-10-20,CC-400,École B,Transport,Fournisseur Nord,421.14,INV-1193,PO-66861
+TX-00609,2025-12-11,CC-200,École B,Services,Papeterie Mauricie,295.59,INV-4765,PO-66861
+TX-00610,2025-10-24,CC-100,École A,Transport,Nouveau Fournisseur,116.44,INV-2606,PO-66861
+TX-00611,2025-12-25,CC-200,École C,IT,Transport X,202.84,INV-9420,
+TX-00612,2025-11-26,CC-400,École B,IT,Fournisseur Nord,155.63,INV-3658,PO-66861
+TX-00613,2026-01-01,CC-200,École A,IT,Transport X,191.05,INV-4342,PO-66861
+TX-00614,2025-12-04,CC-400,École C,Services,Entretien Pro,160.41,INV-2485,PO-66861
+TX-00615,2025-12-09,CC-200,École C,Fournitures,Nouveau Fournisseur,355.83,INV-4990,PO-66861
+TX-00616,2025-11-29,CC-300,Centre administratif,Entretien,Transport X,140.24,INV-6374,PO-66861
+TX-00617,2025-11-22,CC-100,Centre administratif,IT,Entretien Pro,315.91,INV-7157,PO-66861
+TX-00618,2026-01-14,CC-300,École A,IT,Entretien Pro,212.07,INV-8915,PO-66861
+TX-00619,2025-12-08,CC-100,École A,Services,Services ABC,149.83,INV-2508,PO-66861
+TX-00620,2025-10-09,CC-200,Centre administratif,Fournitures,Fournisseur Nord,168.56,INV-8474,PO-66861
+TX-00621,2025-11-28,CC-100,Centre administratif,Services,Transport X,136.13,INV-7166,PO-66861
+TX-00622,2025-11-14,CC-100,École C,Services,Fournisseur Nord,307.67,INV-5234,PO-66861
+TX-00623,2026-01-06,CC-100,École C,Fournitures,Papeterie Mauricie,151.95,INV-8810,PO-66861
+TX-00624,2025-12-03,CC-300,École A,Services,Nouveau Fournisseur,307.4,INV-8069,PO-66861
+TX-00625,2025-09-24,CC-300,École C,IT,TechQC,140.46,INV-5996,PO-66861
+TX-00626,2025-11-14,CC-400,École A,Entretien,TechQC,69.04,INV-8113,PO-66861
+TX-00627,2026-01-16,CC-200,Centre administratif,Entretien,Entretien Pro,326.68,INV-6774,PO-66861
+TX-00628,2025-10-24,CC-100,Centre administratif,Transport,Services ABC,91.12,INV-6711,PO-66861
+TX-00629,2025-10-18,CC-100,École A,Entretien,Nouveau Fournisseur,394.62,INV-2300,PO-66861
+TX-00630,2025-12-04,CC-100,École A,IT,Entretien Pro,238.2,INV-8223,PO-66861
+TX-00631,2026-01-15,CC-100,Centre administratif,IT,Papeterie Mauricie,61.78,INV-1386,PO-66861
+TX-00632,2025-10-11,CC-200,École A,Entretien,Services ABC,98.1,INV-4407,PO-66861
+TX-00633,2025-12-19,CC-100,Centre administratif,Entretien,Fournisseur Nord,129.78,INV-3061,PO-66861
+TX-00634,2025-09-30,CC-300,École C,Services,Entretien Pro,106.33,INV-7730,PO-66861
+TX-00635,2025-12-06,CC-300,École C,Services,Services ABC,84.07,INV-6508,
+TX-00636,2025-12-03,CC-200,École C,Entretien,Fournisseur Nord,293.26,INV-5703,
+TX-00637,2025-10-15,CC-100,École B,Entretien,Entretien Pro,155.14,INV-4794,PO-66861
+TX-00638,2026-01-02,CC-400,Centre administratif,Services,TechQC,232.92,INV-7647,PO-66861
+TX-00639,2026-01-15,CC-100,École B,Transport,TechQC,137.03,INV-3921,PO-66861
+TX-00640,2025-10-19,CC-400,École C,Fournitures,Transport X,221.07,INV-7651,PO-66861
+TX-00641,2025-09-29,CC-400,École C,IT,Fournisseur Nord,111.25,INV-9810,PO-66861
+TX-00642,2025-09-21,CC-400,École B,Fournitures,Fournisseur Nord,178.17,INV-1593,PO-66861
+TX-00643,2026-01-03,CC-300,École A,IT,Papeterie Mauricie,264.59,INV-7151,PO-66861
+TX-00644,2026-01-01,CC-300,École B,IT,Fournisseur Nord,186.66,INV-8502,PO-66861
+TX-00645,2025-12-09,CC-400,École C,Transport,TechQC,134.68,INV-4706,
+TX-00646,2025-10-25,CC-400,École A,Services,Transport X,89.45,INV-1324,PO-66861
+TX-00647,2025-10-01,CC-300,Centre administratif,Entretien,TechQC,202.14,INV-2437,PO-66861
+TX-00648,2025-10-11,CC-400,École C,Entretien,TechQC,226.83,INV-4706,PO-66861
+TX-00649,2025-12-05,CC-100,École C,Entretien,Fournisseur Nord,153.25,INV-5104,PO-66861
+TX-00650,2025-09-30,CC-100,Centre administratif,Transport,Services ABC,109.94,INV-6318,
+TX-00651,2025-12-19,CC-300,École A,IT,Entretien Pro,257.93,INV-3967,PO-66861
+TX-00652,2026-01-04,CC-300,École A,IT,Fournisseur Nord,909.71,INV-8410,
+TX-00653,2025-11-27,CC-400,École B,Entretien,TechQC,148.92,INV-1111,PO-66861
+TX-00654,2026-01-07,CC-100,École B,Services,Fournisseur Nord,225.63,INV-1517,
+TX-00655,2025-10-29,CC-100,École A,Transport,Entretien Pro,231.67,INV-2325,PO-66861
+TX-00656,2025-09-22,CC-400,École B,Transport,Fournisseur Nord,34.19,INV-7043,PO-66861
+TX-00657,2026-01-06,CC-400,Centre administratif,Fournitures,Papeterie Mauricie,196.47,INV-2567,PO-66861
+TX-00658,2026-01-04,CC-100,École A,IT,TechQC,114.52,INV-4104,
+TX-00659,2025-12-28,CC-100,Centre administratif,Fournitures,Transport X,445.88,INV-7602,
+TX-00660,2025-12-28,CC-300,École C,Services,Entretien Pro,153.69,INV-1368,PO-66861
+TX-00661,2025-11-15,CC-300,Centre administratif,Transport,Transport X,109.36,INV-8422,PO-66861
+TX-00662,2025-11-11,CC-200,Centre administratif,Transport,Services ABC,157.27,INV-3990,PO-66861
+TX-00663,2025-09-26,CC-300,École C,IT,Fournisseur Nord,202.0,INV-2276,PO-66861
+TX-00664,2025-11-26,CC-300,École B,Entretien,Transport X,125.97,INV-6764,PO-66861
+TX-00665,2025-09-29,CC-100,Centre administratif,Fournitures,Nouveau Fournisseur,245.24,INV-5113,PO-66861
+TX-00666,2025-10-20,CC-300,École C,Entretien,Fournisseur Nord,75.17,INV-1745,PO-66861
+TX-00667,2025-10-08,CC-300,École C,Transport,Transport X,156.58,INV-6496,PO-66861
+TX-00668,2025-12-27,CC-400,Centre administratif,Services,Fournisseur Nord,300.12,INV-8633,PO-66861
+TX-00669,2025-11-25,CC-100,Centre administratif,IT,Papeterie Mauricie,651.95,INV-2945,
+TX-00670,2025-10-01,CC-400,École B,Fournitures,TechQC,286.93,INV-1386,PO-66861
+TX-00671,2025-10-20,CC-300,École A,Entretien,TechQC,216.32,INV-5677,
+TX-00672,2025-12-23,CC-200,Centre administratif,Entretien,Nouveau Fournisseur,547.81,INV-3151,PO-66861
+TX-00673,2025-10-09,CC-100,École A,Fournitures,Transport X,351.57,INV-7483,PO-66861
+TX-00674,2025-10-18,CC-300,École C,Transport,Papeterie Mauricie,534.59,INV-3966,PO-66861
+TX-00675,2026-01-01,CC-400,École C,Fournitures,Transport X,366.4,INV-3739,PO-66861
+TX-00676,2026-01-10,CC-100,École C,Entretien,Papeterie Mauricie,167.9,INV-1577,
+TX-00677,2025-12-18,CC-100,École B,Entretien,Papeterie Mauricie,214.43,INV-2259,PO-66861
+TX-00678,2025-11-23,CC-100,École A,IT,Papeterie Mauricie,203.66,INV-9328,PO-66861
+TX-00679,2025-12-31,CC-100,École C,Transport,Papeterie Mauricie,220.61,INV-7263,PO-66861
+TX-00680,2026-01-15,CC-300,École B,Services,Services ABC,206.48,INV-9695,PO-66861
+TX-00681,2026-01-05,CC-100,Centre administratif,Services,Services ABC,109.01,INV-1431,
+TX-00682,2025-12-12,CC-400,École A,Entretien,Fournisseur Nord,46.18,INV-9143,PO-66861
+TX-00683,2025-12-03,CC-400,École B,Services,Papeterie Mauricie,117.14,INV-6692,
+TX-00684,2025-12-12,CC-300,Centre administratif,Transport,Services ABC,48.57,INV-2789,PO-66861
+TX-00685,2025-11-26,CC-100,École C,Entretien,Entretien Pro,189.46,INV-6381,PO-66861
+TX-00686,2025-10-24,CC-300,Centre administratif,IT,Entretien Pro,181.81,INV-8497,PO-66861
+TX-00687,2025-12-20,CC-100,École A,Services,Services ABC,61.0,INV-4986,PO-66861
+TX-00688,2025-11-25,CC-300,École A,Entretien,TechQC,283.53,INV-4039,PO-66861
+TX-00689,2025-10-23,CC-300,École B,Fournitures,Entretien Pro,318.45,INV-9608,
+TX-00690,2026-01-12,CC-300,École C,Transport,Services ABC,192.93,INV-3598,PO-66861
+TX-00691,2025-09-28,CC-300,Centre administratif,IT,TechQC,535.92,INV-8247,PO-66861
+TX-00692,2025-09-21,CC-300,École A,Entretien,Papeterie Mauricie,611.91,INV-7209,PO-66861
+TX-00693,2025-12-15,CC-400,École C,Entretien,TechQC,82.77,INV-1426,
+TX-00694,2025-10-04,CC-200,Centre administratif,Services,Entretien Pro,355.62,INV-1768,PO-66861
+TX-00695,2025-12-19,CC-400,École B,Services,Fournisseur Nord,241.42,INV-1618,PO-66861
+TX-00696,2025-10-01,CC-400,École C,Services,Nouveau Fournisseur,333.08,INV-1048,PO-66861
+TX-00697,2025-10-31,CC-100,Centre administratif,Services,TechQC,332.75,INV-4869,
+TX-00698,2025-12-20,CC-200,Centre administratif,IT,Transport X,113.58,INV-9377,
+TX-00699,2026-01-11,CC-300,Centre administratif,IT,TechQC,123.34,INV-7370,PO-66861
+TX-00700,2025-12-02,CC-400,École C,Transport,Entretien Pro,105.92,INV-4185,PO-66861
+TX-00701,2025-10-21,CC-400,École C,Fournitures,Services ABC,110.98,INV-7021,
+TX-00702,2025-12-22,CC-400,École A,IT,Transport X,170.03,INV-8153,
+TX-00703,2025-11-18,CC-100,École B,Transport,Services ABC,70.55,INV-1531,
+TX-00704,2026-01-04,CC-400,École B,Transport,Papeterie Mauricie,91.86,INV-4831,PO-66861
+TX-00705,2025-11-29,CC-100,Centre administratif,Entretien,Transport X,263.85,INV-8122,PO-66861
+TX-00706,2026-01-15,CC-400,École C,IT,Services ABC,173.1,INV-1834,PO-66861
+TX-00707,2025-09-22,CC-300,École A,Transport,Fournisseur Nord,232.51,INV-5798,PO-66861
+TX-00708,2025-11-19,CC-400,Centre administratif,Entretien,Transport X,53.09,INV-5270,PO-66861
+TX-00709,2025-10-09,CC-400,École A,Entretien,Transport X,108.91,INV-5327,PO-66861
+TX-00710,2026-01-04,CC-400,École B,Transport,TechQC,126.34,INV-2538,PO-66861
+TX-00711,2025-12-29,CC-300,École C,Services,Services ABC,185.15,INV-6447,PO-66861
+TX-00712,2025-12-28,CC-300,École A,Entretien,TechQC,123.83,INV-1727,PO-66861
+TX-00713,2025-11-11,CC-100,École A,Services,Fournisseur Nord,332.48,INV-7742,PO-66861
+TX-00714,2025-10-07,CC-200,École B,IT,TechQC,174.53,INV-1170,PO-66861
+TX-00715,2025-11-07,CC-100,École A,Entretien,TechQC,183.29,INV-5075,
+TX-00716,2025-11-21,CC-300,École A,Entretien,TechQC,182.87,INV-4606,PO-66861
+TX-00717,2025-09-27,CC-200,École B,IT,Papeterie Mauricie,287.2,INV-8545,PO-66861
+TX-00718,2025-12-27,CC-400,École A,Fournitures,Services ABC,133.41,INV-3326,PO-66861
+TX-00719,2025-12-30,CC-400,École B,IT,Transport X,375.99,INV-1154,
+TX-00720,2025-10-30,CC-300,École B,Fournitures,Papeterie Mauricie,244.46,INV-4023,PO-66861
+TX-00721,2025-10-08,CC-400,École B,IT,Transport X,200.36,INV-8726,PO-66861
+TX-00722,2025-12-18,CC-100,École A,IT,Papeterie Mauricie,186.26,INV-9654,
+TX-00723,2025-12-18,CC-200,École C,Entretien,Fournisseur Nord,254.22,INV-2060,PO-66861
+TX-00724,2025-11-16,CC-100,École C,Services,TechQC,350.73,INV-8461,PO-66861
+TX-00725,2025-10-17,CC-100,École C,Fournitures,TechQC,335.15,INV-8579,
+TX-00726,2025-12-16,CC-200,Centre administratif,Entretien,Entretien Pro,231.44,INV-7352,PO-66861
+TX-00727,2025-10-12,CC-400,École C,Fournitures,Entretien Pro,320.5,INV-9128,PO-66861
+TX-00728,2025-11-18,CC-400,Centre administratif,Services,Fournisseur Nord,195.77,INV-3196,
+TX-00729,2025-10-26,CC-300,École A,IT,Transport X,409.17,INV-1925,PO-66861
+TX-00730,2025-11-04,CC-400,École A,IT,Services ABC,178.16,INV-7748,
+TX-00731,2025-11-22,CC-400,Centre administratif,Fournitures,Transport X,47.05,INV-7627,PO-66861
+TX-00732,2025-11-15,CC-200,École C,Services,Papeterie Mauricie,432.52,INV-7280,PO-66861
+TX-00733,2025-09-21,CC-100,Centre administratif,IT,Services ABC,194.44,INV-2175,PO-66861
+TX-00734,2025-12-02,CC-300,École C,IT,Papeterie Mauricie,84.67,INV-5751,PO-66861
+TX-00735,2025-09-27,CC-400,Centre administratif,Entretien,TechQC,159.36,INV-6295,PO-66861
+TX-00736,2025-10-16,CC-300,École A,Entretien,Transport X,102.05,INV-3149,PO-66861
+TX-00737,2025-12-28,CC-400,École A,Fournitures,TechQC,709.91,INV-5072,
+TX-00738,2025-10-06,CC-100,École C,Entretien,TechQC,250.51,INV-2870,PO-66861
+TX-00739,2025-12-04,CC-200,École C,IT,Papeterie Mauricie,65.39,INV-6933,PO-66861
+TX-00740,2025-12-28,CC-100,École A,Services,TechQC,258.53,INV-4774,PO-66861
+TX-00741,2025-12-19,CC-300,Centre administratif,Services,Services ABC,139.88,INV-9710,
+TX-00742,2026-01-02,CC-300,École B,Transport,TechQC,630.12,INV-3488,
+TX-00743,2025-12-09,CC-200,École B,Transport,Papeterie Mauricie,91.45,INV-6044,PO-66861
+TX-00744,2026-01-05,CC-300,École B,Transport,TechQC,42.07,INV-8962,PO-66861
+TX-00745,2025-11-14,CC-300,École C,Transport,Fournisseur Nord,189.2,INV-1186,
+TX-00746,2025-09-23,CC-400,Centre administratif,Services,Papeterie Mauricie,144.57,INV-5191,PO-66861
+TX-00747,2025-09-25,CC-400,École B,IT,Services ABC,138.27,INV-4044,
+TX-00748,2025-09-28,CC-100,École A,Transport,Papeterie Mauricie,45.07,INV-7098,PO-66861
+TX-00749,2025-12-20,CC-100,École C,Services,Fournisseur Nord,239.23,INV-1598,PO-66861
+TX-00750,2025-12-22,CC-400,École C,Entretien,TechQC,537.9,INV-9073,PO-66861
+TX-00751,2025-10-29,CC-300,École A,Fournitures,Entretien Pro,52.41,INV-2072,
+TX-00752,2025-09-24,CC-200,École C,Entretien,Services ABC,388.11,INV-6589,PO-66861
+TX-00753,2025-10-11,CC-300,École A,Transport,Fournisseur Nord,125.25,INV-6195,PO-66861
+TX-00754,2025-12-25,CC-300,École B,Services,TechQC,834.52,INV-2446,PO-66861
+TX-00755,2025-10-22,CC-300,École A,Entretien,Fournisseur Nord,240.66,INV-4626,PO-66861
+TX-00756,2025-11-19,CC-300,Centre administratif,IT,Entretien Pro,160.44,INV-3874,PO-66861
+TX-00757,2025-11-26,CC-400,École C,Fournitures,Fournisseur Nord,371.85,INV-7486,PO-66861
+TX-00758,2025-11-20,CC-100,École B,Entretien,Papeterie Mauricie,255.17,INV-9302,PO-66861
+TX-00759,2025-11-14,CC-400,École C,Transport,Papeterie Mauricie,123.33,INV-6195,PO-66861
+TX-00760,2025-10-01,CC-400,École B,Services,Fournisseur Nord,287.62,INV-1413,PO-66861
+TX-00761,2025-10-15,CC-200,Centre administratif,Services,Services ABC,130.07,INV-3468,
+TX-00762,2026-01-14,CC-400,École C,Entretien,Services ABC,56.68,INV-2994,PO-66861
+TX-00763,2025-10-19,CC-300,École A,Services,Transport X,678.94,INV-4200,PO-66861
+TX-00764,2025-12-12,CC-400,École B,IT,Nouveau Fournisseur,202.2,INV-6561,
+TX-00765,2025-12-09,CC-300,École B,IT,Papeterie Mauricie,122.01,INV-7749,PO-66861
+TX-00766,2025-11-08,CC-100,École C,Entretien,Transport X,225.92,INV-8687,
+TX-00767,2025-09-22,CC-100,Centre administratif,Entretien,Fournisseur Nord,65.77,INV-9841,PO-66861
+TX-00768,2026-01-11,CC-300,École A,Fournitures,TechQC,75.2,INV-8383,PO-66861
+TX-00769,2025-11-18,CC-400,École A,Fournitures,Papeterie Mauricie,131.0,INV-6691,PO-66861
+TX-00770,2025-12-21,CC-300,École A,Entretien,Services ABC,129.31,INV-7576,PO-66861
+TX-00771,2025-10-01,CC-300,Centre administratif,Transport,Entretien Pro,189.94,INV-7862,PO-66861
+TX-00772,2025-11-24,CC-400,École C,Entretien,Transport X,376.03,INV-7319,
+TX-00773,2025-10-08,CC-200,École B,Fournitures,Fournisseur Nord,133.2,INV-3926,
+TX-00774,2025-10-05,CC-100,École B,Services,Services ABC,249.71,INV-4361,PO-66861
+TX-00775,2026-01-06,CC-400,École C,Transport,Transport X,268.0,INV-7784,
+TX-00776,2025-10-19,CC-100,Centre administratif,IT,Nouveau Fournisseur,125.44,INV-1552,PO-66861
+TX-00777,2025-10-16,CC-200,École A,Fournitures,TechQC,210.29,INV-5076,PO-66861
+TX-00778,2025-10-11,CC-400,École A,Fournitures,Entretien Pro,98.23,INV-6721,PO-66861
+TX-00779,2025-09-22,CC-200,École C,Transport,Nouveau Fournisseur,506.74,INV-7474,
+TX-00780,2025-10-19,CC-200,École A,IT,Transport X,243.67,INV-1653,
+TX-00781,2025-10-10,CC-400,Centre administratif,Services,TechQC,183.23,INV-6299,PO-66861
+TX-00782,2025-10-26,CC-100,Centre administratif,IT,Services ABC,75.88,INV-8184,PO-66861
+TX-00783,2025-12-14,CC-300,Centre administratif,Fournitures,Papeterie Mauricie,195.47,INV-4508,PO-66861
+TX-00784,2025-10-09,CC-100,École B,IT,TechQC,110.1,INV-2180,PO-66861
+TX-00785,2025-10-26,CC-100,École A,Fournitures,Entretien Pro,286.83,INV-6312,PO-66861
+TX-00786,2025-10-29,CC-300,École A,Entretien,Services ABC,167.74,INV-1220,PO-66861
+TX-00787,2025-09-24,CC-300,École C,Entretien,Papeterie Mauricie,106.91,INV-5217,PO-66861
+TX-00788,2025-10-22,CC-300,École A,Services,Fournisseur Nord,330.82,INV-9991,
+TX-00789,2025-12-09,CC-200,Centre administratif,Transport,Transport X,289.74,INV-5011,PO-66861
+TX-00790,2025-12-13,CC-300,Centre administratif,Fournitures,Papeterie Mauricie,123.27,INV-2506,PO-66861
+TX-00791,2025-12-10,CC-100,École A,Entretien,Transport X,385.8,INV-8198,
+TX-00792,2025-12-29,CC-400,École B,Entretien,Services ABC,149.31,INV-6236,PO-66861
+TX-00793,2026-01-09,CC-300,Centre administratif,Services,TechQC,148.27,INV-5924,PO-66861
+TX-00794,2025-10-20,CC-100,École C,Fournitures,TechQC,196.46,INV-1553,
+TX-00795,2025-10-16,CC-200,École A,Transport,Papeterie Mauricie,111.14,INV-6223,PO-66861
+TX-00796,2025-12-30,CC-400,Centre administratif,Services,Services ABC,136.04,INV-9826,
+TX-00797,2025-12-02,CC-200,Centre administratif,IT,Papeterie Mauricie,163.32,INV-8011,PO-66861
+TX-00798,2025-09-30,CC-400,École C,Services,Transport X,490.14,INV-1149,PO-66861
+TX-00799,2025-10-10,CC-100,École A,Entretien,Services ABC,480.47,INV-1511,PO-66861
+TX-00800,2025-11-08,CC-400,Centre administratif,IT,Fournisseur Nord,153.2,INV-7190,PO-66861
+TX-00801,2025-09-24,CC-100,École B,IT,Papeterie Mauricie,516.35,INV-9259,PO-66861
+TX-00802,2025-12-10,CC-400,Centre administratif,Transport,Services ABC,176.24,INV-8592,PO-66861
+TX-00803,2025-10-09,CC-100,Centre administratif,Fournitures,Transport X,232.15,INV-1682,
+TX-00804,2025-09-28,CC-200,École B,Entretien,Transport X,321.93,INV-3666,PO-66861
+TX-00805,2025-11-08,CC-300,Centre administratif,Transport,Entretien Pro,219.17,INV-6536,PO-66861
+TX-00806,2025-12-31,CC-100,Centre administratif,IT,Entretien Pro,871.2,INV-1071,
+TX-00807,2025-12-14,CC-400,École A,Fournitures,TechQC,212.34,INV-4946,PO-66861
+TX-00808,2025-11-18,CC-400,École C,Entretien,Services ABC,83.23,INV-1333,PO-66861
+TX-00809,2025-12-16,CC-200,École C,Fournitures,Entretien Pro,423.5,INV-3908,PO-66861
+TX-00810,2026-01-08,CC-200,École A,IT,Transport X,138.68,INV-1548,
+TX-00811,2025-12-29,CC-400,Centre administratif,Services,Transport X,148.74,INV-6365,PO-66861
+TX-00812,2025-09-25,CC-200,École A,Entretien,Transport X,25.93,INV-7789,PO-66861
+TX-00813,2025-12-04,CC-400,École C,Services,Entretien Pro,347.46,INV-2794,PO-66861
+TX-00814,2025-11-10,CC-300,École B,Services,Services ABC,308.58,INV-5755,PO-66861
+TX-00815,2025-11-27,CC-200,Centre administratif,IT,TechQC,304.71,INV-6379,
+TX-00816,2025-10-14,CC-300,École A,Services,Papeterie Mauricie,342.39,INV-9067,
+TX-00817,2026-01-06,CC-300,École B,Services,Services ABC,544.11,INV-2250,
+TX-00818,2025-12-16,CC-300,Centre administratif,IT,Services ABC,175.93,INV-6691,PO-66861
+TX-00819,2025-11-09,CC-200,École B,Services,Fournisseur Nord,333.44,INV-8060,PO-66861
+TX-00820,2025-10-14,CC-300,École C,Transport,Papeterie Mauricie,111.78,INV-6346,PO-66861
+TX-00821,2025-11-24,CC-300,École B,IT,Papeterie Mauricie,144.03,INV-5534,PO-66861
+TX-00822,2025-10-26,CC-300,École A,IT,Papeterie Mauricie,360.28,INV-2816,
+TX-00823,2025-10-14,CC-300,École A,IT,Entretien Pro,233.74,INV-8578,PO-66861
+TX-00824,2025-11-02,CC-400,Centre administratif,Entretien,Transport X,76.19,INV-3012,PO-66861
+TX-00825,2025-10-12,CC-100,Centre administratif,Services,Transport X,229.26,INV-8685,PO-66861
+TX-00826,2025-09-26,CC-200,École C,Services,Nouveau Fournisseur,225.33,INV-9806,
+TX-00827,2025-12-23,CC-300,École C,Entretien,Services ABC,106.47,INV-6753,PO-66861
+TX-00828,2025-11-27,CC-200,École B,Fournitures,Papeterie Mauricie,240.4,INV-9569,PO-66861
+TX-00829,2025-12-22,CC-400,École C,IT,Fournisseur Nord,139.36,INV-3958,PO-66861
+TX-00830,2025-11-30,CC-400,École A,IT,Papeterie Mauricie,65.31,INV-4939,
+TX-00831,2026-01-18,CC-300,École A,Entretien,Entretien Pro,88.04,INV-7051,
+TX-00832,2025-10-27,CC-400,École B,IT,Fournisseur Nord,572.47,INV-8154,PO-66861
+TX-00833,2025-12-21,CC-100,Centre administratif,IT,Transport X,67.71,INV-7260,
+TX-00834,2025-10-10,CC-300,Centre administratif,Services,Entretien Pro,209.52,INV-7480,PO-66861
+TX-00835,2025-10-24,CC-200,École C,IT,Papeterie Mauricie,269.49,INV-2614,PO-66861
+TX-00836,2025-12-09,CC-100,École C,Fournitures,Transport X,274.64,INV-3498,PO-66861
+TX-00837,2025-11-25,CC-400,Centre administratif,Transport,Papeterie Mauricie,81.73,INV-1320,PO-66861
+TX-00838,2025-10-30,CC-100,École B,Fournitures,Services ABC,147.08,INV-2799,PO-66861
+TX-00839,2025-11-29,CC-400,École B,Services,Papeterie Mauricie,198.65,INV-6207,PO-66861
+TX-00840,2025-12-24,CC-400,École C,Services,Services ABC,304.95,INV-7738,PO-66861
+TX-00841,2026-01-13,CC-400,École C,Entretien,Services ABC,119.2,INV-2711,PO-66861
+TX-00842,2025-11-13,CC-400,École C,Services,Services ABC,85.09,INV-9662,
+TX-00843,2025-11-16,CC-300,École A,Entretien,Nouveau Fournisseur,486.94,INV-8772,PO-66861
+TX-00844,2025-10-18,CC-200,École C,Services,Services ABC,371.8,INV-9851,PO-66861
+TX-00845,2026-01-03,CC-400,École B,Services,Services ABC,230.57,INV-5866,
+TX-00846,2026-01-11,CC-300,École A,Fournitures,Entretien Pro,122.03,INV-4214,
+TX-00847,2025-10-22,CC-300,Centre administratif,IT,Fournisseur Nord,236.13,INV-6274,PO-66861
+TX-00848,2025-10-23,CC-100,École A,Fournitures,Nouveau Fournisseur,272.47,INV-1589,
+TX-00849,2025-10-15,CC-200,École A,Entretien,Entretien Pro,312.45,INV-5976,PO-66861
+TX-00850,2026-01-17,CC-200,École A,Services,TechQC,80.49,INV-3872,PO-66861
+TX-00851,2025-11-01,CC-200,École C,Fournitures,Papeterie Mauricie,195.5,INV-1385,
+TX-00852,2025-09-25,CC-300,Centre administratif,Fournitures,Services ABC,163.47,INV-1629,
+TX-00853,2025-10-19,CC-400,École B,Transport,Fournisseur Nord,88.12,INV-1643,PO-66861
+TX-00854,2025-11-23,CC-200,École A,Services,Fournisseur Nord,208.55,INV-9888,PO-66861
+TX-00855,2025-11-22,CC-200,École B,Fournitures,Services ABC,185.43,INV-3551,
+TX-00856,2025-11-30,CC-400,École B,Transport,Papeterie Mauricie,138.83,INV-3764,PO-66861
+TX-00857,2026-01-12,CC-200,École A,Transport,Entretien Pro,234.49,INV-4757,
+TX-00858,2025-10-24,CC-400,École C,Entretien,TechQC,72.08,INV-8626,PO-66861
+TX-00859,2025-11-15,CC-400,École C,Entretien,Nouveau Fournisseur,245.08,INV-1434,PO-66861
+TX-00860,2025-11-17,CC-100,École B,Entretien,Transport X,239.95,INV-3217,PO-66861
+TX-00861,2025-09-29,CC-200,École B,Transport,Fournisseur Nord,218.03,INV-6560,PO-66861
+TX-00862,2025-10-23,CC-300,Centre administratif,Transport,Papeterie Mauricie,497.31125659132704,INV-9638,
+TX-00863,2025-09-25,CC-100,École C,Fournitures,Fournisseur Nord,83.04,INV-6724,PO-66861
+TX-00864,2026-01-08,CC-200,École A,Fournitures,Fournisseur Nord,68.03,INV-5401,PO-66861
+TX-00865,2025-09-26,CC-100,Centre administratif,Transport,Entretien Pro,211.75,INV-9083,PO-66861
+TX-00866,2025-11-12,CC-100,École A,Services,Services ABC,243.68,INV-8503,PO-66861
+TX-00867,2025-12-01,CC-400,Centre administratif,IT,Services ABC,719.02,INV-9579,PO-66861
+TX-00868,2025-11-13,CC-200,École A,IT,Fournisseur Nord,270.64,INV-6393,PO-66861
+TX-00869,2026-01-14,CC-400,École C,IT,TechQC,102.71,INV-3536,
+TX-00870,2025-09-29,CC-200,École B,Transport,Papeterie Mauricie,306.1,INV-7893,
+TX-00871,2025-11-04,CC-400,Centre administratif,Fournitures,Fournisseur Nord,104.62,INV-6283,PO-66861
+TX-00872,2026-01-14,CC-400,École B,Transport,Transport X,69.01,INV-1655,PO-66861
+TX-00873,2025-10-01,CC-300,École A,Entretien,Services ABC,988.23,INV-8928,PO-66861
+TX-00874,2025-11-25,CC-400,École B,IT,Transport X,224.03,INV-1788,PO-66861
+TX-00875,2026-01-04,CC-100,École B,IT,Papeterie Mauricie,288.51,INV-7376,PO-66861
+TX-00876,2025-11-04,CC-100,École C,IT,TechQC,261.47,INV-4215,PO-66861
+TX-00877,2026-01-10,CC-400,École A,Entretien,Papeterie Mauricie,588.66,INV-2653,PO-66861
+TX-00878,2025-11-13,CC-100,École B,Entretien,TechQC,218.04,INV-8897,
+TX-00879,2025-10-19,CC-100,Centre administratif,Fournitures,Nouveau Fournisseur,560.02,INV-6696,PO-66861
+TX-00880,2026-01-10,CC-400,École C,Fournitures,Transport X,92.97,INV-9182,
+TX-00881,2025-10-16,CC-100,École A,Transport,Fournisseur Nord,73.34,INV-3903,PO-66861
+TX-00882,2025-11-08,CC-300,École A,Services,Papeterie Mauricie,458.18,INV-7394,
+TX-00883,2025-12-11,CC-100,École C,Entretien,Services ABC,472.79,INV-8206,PO-66861
+TX-00884,2025-12-23,CC-300,École C,Fournitures,Fournisseur Nord,252.64,INV-6387,PO-66861
+TX-00885,2026-01-17,CC-200,École A,IT,Services ABC,209.97,INV-3567,
+TX-00886,2025-12-26,CC-200,Centre administratif,Transport,Services ABC,201.95,INV-1442,PO-66861
+TX-00887,2025-12-15,CC-100,École A,Fournitures,Entretien Pro,115.9,INV-5453,PO-66861
+TX-00888,2025-10-05,CC-400,Centre administratif,IT,Transport X,492.81,INV-9351,
+TX-00889,2025-11-18,CC-400,École A,Transport,Entretien Pro,278.18,INV-3881,PO-66861
+TX-00890,2025-12-26,CC-300,École C,Services,Transport X,251.85,INV-6938,PO-66861
+TX-00891,2025-10-21,CC-100,Centre administratif,Fournitures,Services ABC,231.48,INV-7217,PO-66861
+TX-00892,2025-11-25,CC-300,Centre administratif,Fournitures,Papeterie Mauricie,358.22,INV-6542,PO-66861
+TX-00893,2025-10-10,CC-100,Centre administratif,Entretien,Papeterie Mauricie,251.7,INV-4467,
+TX-00894,2025-10-20,CC-100,École A,Transport,Services ABC,294.27,INV-8577,
+TX-00895,2025-09-29,CC-400,École C,IT,Papeterie Mauricie,84.79,INV-4387,PO-66861
+TX-00896,2025-10-26,CC-400,École B,Fournitures,Transport X,252.53,INV-3127,
+TX-00897,2026-01-05,CC-100,École B,Entretien,Fournisseur Nord,751.21,INV-9064,PO-66861
+TX-00898,2025-11-13,CC-100,École B,Fournitures,Services ABC,129.41,INV-6578,
+TX-00899,2025-11-29,CC-400,École B,Entretien,Papeterie Mauricie,166.71,INV-1868,PO-66861
+TX-00900,2025-10-14,CC-100,École C,Services,TechQC,323.68,INV-7145,PO-66861
+TX-00901,2025-12-31,CC-200,École A,Fournitures,TechQC,337.73,INV-3493,PO-66861
+TX-00902,2025-11-24,CC-300,Centre administratif,Entretien,Transport X,272.02,INV-7804,PO-66861
+TX-00903,2025-10-11,CC-100,École B,Fournitures,Fournisseur Nord,63.34,INV-9264,PO-66861
+TX-00904,2025-11-05,CC-400,École B,Services,Services ABC,251.17,INV-1852,PO-66861
+TX-00905,2026-01-14,CC-300,Centre administratif,Services,Services ABC,83.98,INV-1272,PO-66861
+TX-00906,2025-10-12,CC-200,École A,IT,Services ABC,106.05,INV-7554,
+TX-00907,2025-12-05,CC-400,École C,Entretien,Transport X,258.85,INV-4498,PO-66861
+TX-00908,2025-10-29,CC-200,École C,Services,Nouveau Fournisseur,209.39,INV-9123,PO-66861
+TX-00909,2025-11-01,CC-400,Centre administratif,Services,Transport X,306.82,INV-7267,
+TX-00910,2025-11-02,CC-100,École A,Transport,Fournisseur Nord,1402.89,INV-6654,
+TX-00911,2025-11-29,CC-400,École A,Transport,Services ABC,300.42,INV-8519,PO-66861
+TX-00912,2025-12-01,CC-300,Centre administratif,Fournitures,Transport X,289.99,INV-2528,PO-66861
+TX-00913,2026-01-06,CC-400,École C,Services,Entretien Pro,101.27,INV-4430,PO-66861
+TX-00914,2025-11-13,CC-400,École A,Fournitures,TechQC,119.35,INV-9267,PO-66861
+TX-00915,2025-12-15,CC-300,Centre administratif,IT,Services ABC,90.8,INV-6322,PO-66861
+TX-00916,2025-12-02,CC-100,École B,IT,Services ABC,128.23,INV-1918,
+TX-00917,2025-12-29,CC-200,École B,Fournitures,TechQC,89.15,INV-1680,PO-66861
+TX-00918,2025-10-21,CC-300,École A,Transport,Entretien Pro,118.06,INV-3073,PO-66861
+TX-00919,2025-09-30,CC-400,École C,IT,Services ABC,158.27,INV-3727,
+TX-00920,2025-12-04,CC-300,École B,Services,Services ABC,94.6,INV-8693,PO-66861
+TX-00921,2025-11-29,CC-400,École C,Fournitures,Fournisseur Nord,72.07,INV-3721,PO-66861
+TX-00922,2025-11-24,CC-100,École C,Entretien,Fournisseur Nord,74.82,INV-6298,PO-66861
+TX-00923,2026-01-10,CC-200,École C,Services,Entretien Pro,243.48,INV-8858,PO-66861
+TX-00924,2025-10-20,CC-300,École B,Entretien,TechQC,188.45,INV-4020,PO-66861
+TX-00925,2025-10-05,CC-400,École B,Services,Nouveau Fournisseur,494.39,INV-3921,PO-66861
+TX-00926,2025-11-19,CC-200,École A,Services,Fournisseur Nord,357.41,INV-8230,
+TX-00927,2026-01-11,CC-200,École B,Services,Papeterie Mauricie,145.27,INV-4439,PO-66861
+TX-00928,2025-12-09,CC-100,École C,Transport,Transport X,280.21,INV-6825,PO-66861
+TX-00929,2025-12-31,CC-400,Centre administratif,IT,TechQC,71.07,INV-7000,PO-66861
+TX-00930,2025-10-11,CC-400,École C,Transport,Fournisseur Nord,799.48,INV-2063,PO-66861
+TX-00931,2025-10-14,CC-400,École A,IT,Papeterie Mauricie,394.26,INV-3861,PO-66861
+TX-00932,2025-12-04,CC-100,École A,Fournitures,TechQC,157.63,INV-3088,
+TX-00933,2025-12-04,CC-300,Centre administratif,IT,Transport X,85.11,INV-4688,
+TX-00934,2025-10-09,CC-200,École B,Transport,Papeterie Mauricie,232.07,INV-8294,PO-66861
+TX-00935,2026-01-08,CC-300,École B,Entretien,Services ABC,53.76,INV-1295,PO-66861
+TX-00936,2025-10-16,CC-300,École A,Services,Nouveau Fournisseur,152.92,INV-8299,
+TX-00937,2025-09-25,CC-300,École A,Transport,Papeterie Mauricie,294.92,INV-7598,PO-66861
+TX-00938,2025-11-26,CC-200,École A,Entretien,Transport X,190.38,INV-1668,PO-66861
+TX-00939,2025-10-20,CC-300,École B,Fournitures,TechQC,131.75,INV-2563,PO-66861
+TX-00940,2025-10-25,CC-100,École B,Fournitures,Fournisseur Nord,336.29,INV-5693,PO-66861
+TX-00941,2025-10-03,CC-300,École B,Entretien,Services ABC,92.29,INV-8898,PO-66861
+TX-00942,2026-01-14,CC-400,École B,Entretien,Fournisseur Nord,218.12,INV-7416,PO-66861
+TX-00943,2025-10-26,CC-400,École B,Services,Services ABC,131.15,INV-2659,
+TX-00944,2025-12-03,CC-100,Centre administratif,Services,Services ABC,104.5,INV-3928,PO-66861
+TX-00945,2025-10-07,CC-100,Centre administratif,IT,Papeterie Mauricie,244.99,INV-5979,PO-66861
+TX-00946,2025-10-07,CC-200,École A,Services,Services ABC,95.07,INV-1565,PO-66861
+TX-00947,2025-12-15,CC-200,École A,Transport,Papeterie Mauricie,624.1,INV-6240,PO-66861
+TX-00948,2025-11-10,CC-400,École C,Fournitures,Transport X,123.96,INV-4753,PO-66861
+TX-00949,2025-11-20,CC-300,École B,Fournitures,Fournisseur Nord,660.75,INV-4743,PO-66861
+TX-00950,2025-11-13,CC-400,École C,Entretien,Fournisseur Nord,89.03,INV-9412,PO-66861
+TX-00951,2025-10-11,CC-300,École A,Fournitures,Transport X,268.77,INV-3455,PO-66861
+TX-00952,2025-10-31,CC-400,École B,Entretien,TechQC,83.12,INV-7571,PO-66861
+TX-00953,2025-10-20,CC-300,Centre administratif,Entretien,Papeterie Mauricie,75.81,INV-2379,
+TX-00954,2025-10-29,CC-200,École C,Fournitures,Services ABC,201.1,INV-2920,PO-66861
+TX-00955,2025-12-19,CC-100,Centre administratif,Entretien,TechQC,281.58,INV-7346,PO-66861
+TX-00956,2025-11-09,CC-300,École A,Transport,Services ABC,79.18,INV-8601,PO-66861
+TX-00957,2025-12-04,CC-100,École A,Transport,Entretien Pro,391.39,INV-7980,PO-66861
+TX-00958,2025-11-29,CC-400,École B,Services,Entretien Pro,107.94,INV-7007,
+TX-00959,2026-01-05,CC-200,École C,Fournitures,Services ABC,197.41,INV-8792,PO-66861
+TX-00960,2025-12-27,CC-100,École A,IT,Fournisseur Nord,232.03,INV-3611,
+TX-00961,2025-12-08,CC-300,École A,Entretien,Entretien Pro,266.81,INV-1198,PO-66861
+TX-00962,2025-12-14,CC-400,Centre administratif,Services,Services ABC,56.34,INV-3417,PO-66861
+TX-00963,2025-11-03,CC-300,École C,Services,TechQC,519.08,INV-5477,PO-66861
+TX-00964,2025-12-14,CC-100,École A,Entretien,Entretien Pro,261.17,INV-2593,PO-66861
+TX-00965,2025-12-20,CC-200,École C,Services,Transport X,137.46,INV-5025,PO-66861
+TX-00966,2025-11-28,CC-300,École A,Services,Entretien Pro,93.16,INV-4642,
+TX-00967,2025-11-11,CC-100,Centre administratif,Fournitures,Papeterie Mauricie,60.27,INV-2421,PO-66861
+TX-00968,2025-09-21,CC-100,École C,Entretien,Entretien Pro,74.82,INV-4240,
+TX-00969,2025-11-18,CC-200,Centre administratif,IT,Papeterie Mauricie,258.32,INV-1561,PO-66861
+TX-00970,2025-12-07,CC-100,École B,Services,Services ABC,145.23,INV-3567,
+TX-00971,2025-12-11,CC-300,École A,Fournitures,Papeterie Mauricie,86.88,INV-3763,
+TX-00972,2025-11-26,CC-100,École C,IT,Services ABC,128.7,INV-8862,PO-66861
+TX-00973,2025-09-29,CC-200,École C,Fournitures,Transport X,501.03,INV-2687,PO-66861
+TX-00974,2025-12-05,CC-400,École B,Transport,Entretien Pro,146.21,INV-7847,PO-66861
+TX-00975,2025-12-20,CC-400,École A,Fournitures,Fournisseur Nord,123.98,INV-7186,PO-66861
+TX-00976,2025-11-10,CC-100,École A,Transport,Fournisseur Nord,436.11,INV-5434,
+TX-00977,2025-10-18,CC-200,Centre administratif,Transport,Papeterie Mauricie,244.75,INV-2399,PO-66861
+TX-00978,2025-09-27,CC-400,Centre administratif,Transport,Papeterie Mauricie,186.57,INV-9663,PO-66861
+TX-00979,2025-12-16,CC-400,École A,IT,Entretien Pro,122.11,INV-5756,PO-66861
+TX-00980,2025-10-04,CC-100,École A,IT,Entretien Pro,66.08,INV-7062,PO-66861
+TX-00981,2025-10-08,CC-400,Centre administratif,IT,Nouveau Fournisseur,118.58,INV-8908,PO-66861
+TX-00982,2025-12-04,CC-200,École B,Fournitures,Transport X,132.65,INV-9566,
+TX-00983,2025-12-09,CC-100,École B,IT,TechQC,157.16,INV-4364,
+TX-00984,2025-12-17,CC-100,Centre administratif,Fournitures,Services ABC,228.5,INV-8422,PO-66861
+TX-00985,2025-12-11,CC-300,École A,Entretien,Papeterie Mauricie,259.47,INV-6625,PO-66861
+TX-00986,2025-10-04,CC-400,École B,Entretien,Fournisseur Nord,209.54,INV-6708,PO-66861
+TX-00987,2025-12-12,CC-400,École A,IT,Entretien Pro,209.19,INV-5389,PO-66861
+TX-00988,2025-11-20,CC-100,Centre administratif,Services,Services ABC,94.17,INV-7242,
+TX-00989,2025-09-28,CC-200,Centre administratif,Fournitures,Fournisseur Nord,44.67,INV-3576,
+TX-00990,2025-10-28,CC-400,École A,Services,Services ABC,129.21,INV-7973,PO-66861
+TX-00991,2026-01-03,CC-400,École B,Services,Services ABC,97.5,INV-4907,PO-66861
+TX-00992,2026-01-10,CC-200,École C,Services,Transport X,118.6,INV-7814,PO-66861
+TX-00993,2025-12-23,CC-100,École A,Services,Fournisseur Nord,151.64,INV-5029,
+TX-00994,2025-10-07,CC-400,École C,IT,Services ABC,80.77,INV-8861,PO-66861
+TX-00995,2025-12-22,CC-200,Centre administratif,Transport,Entretien Pro,88.07,INV-9612,PO-66861
+TX-00996,2025-12-12,CC-400,École C,Entretien,Entretien Pro,169.83,INV-4059,PO-66861
+TX-00997,2025-11-15,CC-200,École A,Entretien,TechQC,195.44,INV-4894,
+TX-00998,2025-11-20,CC-200,Centre administratif,Transport,TechQC,118.34,INV-4270,PO-66861
+TX-00999,2026-01-09,CC-400,École B,Entretien,Services ABC,250.61,INV-7889,
+TX-01000,2025-12-26,CC-300,École A,Services,Entretien Pro,157.17,INV-3222,
+TX-01001,2025-09-21,CC-300,École B,Transport,Transport X,93.42,INV-1395,PO-66861
+TX-01002,2025-11-29,CC-100,École C,Services,Papeterie Mauricie,186.14,INV-9296,PO-66861
+TX-01003,2025-12-16,CC-200,École B,IT,Fournisseur Nord,616.2,INV-6789,PO-66861
+TX-01004,2025-10-11,CC-200,Centre administratif,Fournitures,Services ABC,116.9,INV-9133,PO-66861
+TX-01005,2025-11-24,CC-300,École C,Transport,Papeterie Mauricie,386.83,INV-9365,PO-66861
+TX-01006,2025-10-11,CC-100,École A,Fournitures,Services ABC,443.88,INV-4977,PO-66861
+TX-01007,2025-12-30,CC-200,Centre administratif,Services,Fournisseur Nord,480.01,INV-4525,
+TX-01008,2025-11-23,CC-300,École C,Fournitures,Papeterie Mauricie,106.2,INV-4610,PO-66861
+TX-01009,2025-10-13,CC-300,École C,Transport,Papeterie Mauricie,671.82,INV-6046,PO-66861
+TX-01010,2025-10-18,CC-300,École B,Services,Services ABC,195.51,INV-2192,
+TX-01011,2025-10-29,CC-400,École B,Services,Papeterie Mauricie,153.71,INV-2822,
+TX-01012,2025-11-25,CC-200,École B,Entretien,Services ABC,156.07,INV-9776,PO-66861
+TX-01013,2025-10-12,CC-100,École B,IT,Papeterie Mauricie,268.01,INV-9065,PO-66861
+TX-01014,2025-12-05,CC-100,École C,Fournitures,TechQC,187.4,INV-7046,PO-66861
+TX-01015,2025-10-31,CC-400,École A,Services,Papeterie Mauricie,161.58,INV-8224,PO-66861
+TX-01016,2025-11-14,CC-400,École C,Transport,Services ABC,417.52,INV-9671,PO-66861
+TX-01017,2025-12-13,CC-300,École C,Fournitures,Transport X,113.32,INV-1166,PO-66861
+TX-01018,2025-12-25,CC-100,École C,Services,Papeterie Mauricie,92.02,INV-6689,PO-66861
+TX-01019,2025-11-16,CC-100,École C,IT,Papeterie Mauricie,303.54,INV-8237,PO-66861
+TX-01020,2025-12-12,CC-200,Centre administratif,Fournitures,Transport X,286.39,INV-5624,PO-66861
+TX-01021,2025-11-17,CC-100,École B,IT,Transport X,369.11,INV-6491,PO-66861
+TX-01022,2025-10-26,CC-100,École C,Entretien,Entretien Pro,90.29,INV-7738,
+TX-01023,2025-10-14,CC-200,Centre administratif,Transport,Transport X,366.1,INV-8076,PO-66861
+TX-01024,2025-10-18,CC-200,Centre administratif,Fournitures,TechQC,247.97,INV-8981,
+TX-01025,2025-11-18,CC-400,École B,Transport,Transport X,570.02,INV-1790,PO-66861
+TX-01026,2026-01-12,CC-200,École C,Fournitures,Fournisseur Nord,80.53,INV-8603,PO-66861
+TX-01027,2025-12-28,CC-300,École C,Fournitures,Transport X,208.9,INV-3538,PO-66861
+TX-01028,2025-10-23,CC-300,École B,Entretien,Services ABC,151.35,INV-4113,PO-66861
+TX-01029,2025-11-08,CC-400,École C,Entretien,Services ABC,64.5,INV-6529,PO-66861
+TX-01030,2025-10-12,CC-200,École A,Services,Fournisseur Nord,113.9,INV-5560,PO-66861
+TX-01031,2025-11-21,CC-400,École C,Entretien,Papeterie Mauricie,377.13,INV-6583,PO-66861
+TX-01032,2025-11-26,CC-100,École A,Fournitures,Fournisseur Nord,133.64,INV-9502,PO-66861
+TX-01033,2025-12-20,CC-100,École B,Entretien,TechQC,113.33,INV-8292,PO-66861
+TX-01034,2026-01-11,CC-400,École B,Entretien,Transport X,318.74,INV-5556,PO-66861
+TX-01035,2026-01-01,CC-300,École C,Fournitures,Transport X,344.73,INV-7916,PO-66861
+TX-01036,2025-10-29,CC-200,École A,Fournitures,Fournisseur Nord,344.26,INV-8217,PO-66861
+TX-01037,2025-11-10,CC-100,École C,Transport,TechQC,108.49,INV-8234,
+TX-01038,2025-12-20,CC-200,École C,Entretien,Entretien Pro,174.56,INV-5723,PO-66861
+TX-01039,2025-12-06,CC-300,École B,Transport,Fournisseur Nord,354.22,INV-4642,PO-66861
+TX-01040,2025-11-02,CC-200,École C,Services,Services ABC,118.34,INV-8491,
+TX-01041,2025-12-04,CC-100,École C,IT,Services ABC,111.38,INV-3045,PO-66861
+TX-01042,2025-12-04,CC-200,École C,Transport,Papeterie Mauricie,493.3271034333857,INV-1614,
+TX-01043,2025-12-17,CC-300,École A,Transport,Fournisseur Nord,500.46,INV-1425,PO-66861
+TX-01044,2025-11-03,CC-300,École B,Services,TechQC,85.73,INV-1011,PO-66861
+TX-01045,2025-10-04,CC-300,École B,Entretien,Services ABC,33.5,INV-6132,PO-66861
+TX-01046,2025-12-19,CC-100,École B,Services,TechQC,70.62,INV-1816,PO-66861
+TX-01047,2025-12-15,CC-100,Centre administratif,Transport,TechQC,93.87,INV-9329,PO-66861
+TX-01048,2025-11-22,CC-200,École B,Entretien,Transport X,165.75,INV-4923,
+TX-01049,2025-12-27,CC-300,École B,Transport,Services ABC,270.51,INV-1216,
+TX-01050,2025-11-17,CC-200,Centre administratif,Entretien,Transport X,164.81,INV-4306,PO-66861
+TX-01051,2025-10-04,CC-100,École B,Transport,Transport X,114.98,INV-8368,PO-66861
+TX-01052,2025-11-04,CC-200,École A,Fournitures,Transport X,200.27,INV-9629,
+TX-01053,2025-12-30,CC-300,École C,Entretien,Fournisseur Nord,97.01,INV-7040,PO-66861
+TX-01054,2025-12-25,CC-400,École B,IT,Entretien Pro,175.83,INV-9971,PO-66861
+TX-01055,2026-01-09,CC-100,École C,Services,TechQC,119.46,INV-3759,PO-66861
+TX-01056,2025-09-25,CC-200,École C,Fournitures,Services ABC,1035.07,INV-2210,PO-66861
+TX-01057,2025-12-08,CC-100,École B,Services,Papeterie Mauricie,308.25,INV-8635,PO-66861
+TX-01058,2025-12-15,CC-200,École A,Services,Papeterie Mauricie,105.34,INV-8508,PO-66861
+TX-01059,2025-10-07,CC-200,Centre administratif,Transport,Papeterie Mauricie,94.82,INV-5867,PO-66861
+TX-01060,2025-12-13,CC-200,Centre administratif,Fournitures,Services ABC,136.34,INV-5582,PO-66861
+TX-01061,2025-12-22,CC-100,École B,Transport,Services ABC,62.23,INV-6430,PO-66861
+TX-01062,2025-12-19,CC-400,École B,IT,Papeterie Mauricie,112.75,INV-8570,PO-66861
+TX-01063,2025-12-02,CC-300,École C,Fournitures,Transport X,112.19,INV-5932,
+TX-01064,2026-01-10,CC-100,École B,IT,Papeterie Mauricie,322.0,INV-4321,PO-66861
+TX-01065,2025-11-03,CC-200,École C,Entretien,Fournisseur Nord,137.37,INV-3175,PO-66861
+TX-01066,2025-11-29,CC-400,École A,IT,Papeterie Mauricie,108.43,INV-7953,PO-66861
+TX-01067,2025-09-24,CC-300,Centre administratif,Services,Services ABC,75.85,INV-9745,
+TX-01068,2025-10-18,CC-400,École B,IT,Fournisseur Nord,84.37,INV-1041,PO-66861
+TX-01069,2025-12-03,CC-300,École B,IT,Nouveau Fournisseur,243.07,INV-3339,
+TX-01070,2025-10-25,CC-200,École C,Services,Services ABC,157.62,INV-5209,
+TX-01071,2025-10-14,CC-100,École A,IT,TechQC,378.9,INV-2837,PO-66861
+TX-01072,2025-12-26,CC-100,École B,Fournitures,Services ABC,120.43,INV-3994,PO-66861
+TX-01073,2025-12-30,CC-300,École B,IT,Fournisseur Nord,360.85,INV-7390,PO-66861
+TX-01074,2026-01-02,CC-400,École A,Fournitures,Entretien Pro,214.25,INV-3267,PO-66861
+TX-01075,2026-01-13,CC-300,École B,IT,Entretien Pro,180.73,INV-7301,
+TX-01076,2025-12-11,CC-200,École C,Transport,Services ABC,49.14,INV-3704,PO-66861
+TX-01077,2025-10-15,CC-200,École A,Fournitures,Papeterie Mauricie,78.37,INV-6085,PO-66861
+TX-01078,2025-10-18,CC-100,École B,Entretien,Papeterie Mauricie,293.52,INV-4771,PO-66861
+TX-01079,2025-12-04,CC-200,Centre administratif,Entretien,Fournisseur Nord,449.7,INV-9908,PO-66861
+TX-01080,2025-11-21,CC-100,Centre administratif,Transport,TechQC,207.31,INV-5463,PO-66861
+TX-01081,2025-10-18,CC-100,École A,Fournitures,Transport X,297.57,INV-8853,PO-66861
+TX-01082,2025-09-30,CC-300,École C,IT,Transport X,139.07,INV-5724,PO-66861
+TX-01083,2025-12-16,CC-100,École C,Transport,TechQC,142.4,INV-4381,PO-66861
+TX-01084,2025-11-01,CC-400,École C,Entretien,Fournisseur Nord,117.81,INV-7610,
+TX-01085,2025-11-08,CC-100,École A,Transport,Services ABC,341.57,INV-4896,PO-66861
+TX-01086,2025-11-05,CC-400,Centre administratif,Entretien,Papeterie Mauricie,226.52,INV-8440,PO-66861
+TX-01087,2025-10-14,CC-400,École C,Fournitures,Transport X,155.68,INV-8857,PO-66861
+TX-01088,2025-10-18,CC-300,Centre administratif,IT,Papeterie Mauricie,146.43,INV-9652,PO-66861
+TX-01089,2025-12-02,CC-200,Centre administratif,Services,Papeterie Mauricie,260.27,INV-7548,PO-66861
+TX-01090,2025-10-20,CC-200,École B,Transport,Entretien Pro,223.64,INV-7021,PO-66861
+TX-01091,2026-01-12,CC-300,École A,Entretien,Fournisseur Nord,105.55,INV-5485,
+TX-01092,2025-12-08,CC-400,École C,Services,Services ABC,553.02,INV-3310,PO-66861
+TX-01093,2025-12-23,CC-200,École B,Entretien,Services ABC,214.23,INV-7174,PO-66861
+TX-01094,2025-12-19,CC-300,École B,IT,Nouveau Fournisseur,255.52,INV-6209,PO-66861
+TX-01095,2025-10-02,CC-400,École A,Fournitures,Services ABC,473.54,INV-7117,PO-66861
+TX-01096,2025-11-27,CC-400,École A,Transport,Fournisseur Nord,352.7,INV-4946,PO-66861
+TX-01097,2026-01-10,CC-200,Centre administratif,Fournitures,Papeterie Mauricie,171.2,INV-3067,
+TX-01098,2025-11-21,CC-300,École A,IT,TechQC,256.82,INV-3115,PO-66861
+TX-01099,2026-01-10,CC-300,Centre administratif,Transport,Fournisseur Nord,90.42,INV-7711,PO-66861
+TX-01100,2026-01-01,CC-300,École A,Services,Entretien Pro,119.52,INV-3991,PO-66861
+TX-01101,2025-12-03,CC-200,Centre administratif,IT,Services ABC,41.71,INV-8397,PO-66861
+TX-01102,2025-11-27,CC-300,École A,Entretien,Transport X,400.71,INV-3062,PO-66861
+TX-01103,2025-12-22,CC-400,Centre administratif,Fournitures,Fournisseur Nord,52.77,INV-4921,PO-66861
+TX-01104,2025-11-03,CC-100,École A,Fournitures,Entretien Pro,282.26,INV-5848,
+TX-01105,2025-11-20,CC-400,École A,Entretien,Services ABC,105.64,INV-7621,PO-66861
+TX-01106,2026-01-02,CC-200,École C,IT,Transport X,95.93,INV-1595,PO-66861
+TX-01107,2025-10-12,CC-100,École A,Transport,Entretien Pro,159.69,INV-5611,PO-66861
+TX-01108,2026-01-02,CC-100,École B,Entretien,Services ABC,215.54,INV-5888,PO-66861
+TX-01109,2025-12-06,CC-300,École C,Entretien,Fournisseur Nord,269.85,INV-3082,PO-66861
+TX-01110,2025-12-29,CC-400,École A,Fournitures,TechQC,573.39,INV-4706,PO-66861
+TX-01111,2025-09-27,CC-100,École B,Entretien,Papeterie Mauricie,228.86,INV-8575,PO-66861
+TX-01112,2025-12-16,CC-400,École B,Entretien,Papeterie Mauricie,321.43,INV-1059,
+TX-01113,2025-10-06,CC-100,École C,IT,Transport X,122.85,INV-9949,PO-66861
+TX-01114,2025-09-25,CC-300,École A,IT,Papeterie Mauricie,288.28,INV-3481,PO-66861
+TX-01115,2025-12-23,CC-300,École C,Fournitures,Papeterie Mauricie,200.26,INV-4986,PO-66861
+TX-01116,2026-01-15,CC-100,École C,IT,Papeterie Mauricie,134.15,INV-9737,PO-66861
+TX-01117,2026-01-17,CC-400,École B,IT,Papeterie Mauricie,170.31,INV-4213,
+TX-01118,2025-12-27,CC-100,École A,Services,Papeterie Mauricie,174.11,INV-6215,PO-66861
+TX-01119,2025-12-01,CC-100,École B,Transport,Fournisseur Nord,205.25,INV-3238,PO-66861
+TX-01120,2025-12-30,CC-200,École C,Services,Services ABC,235.31,INV-1583,PO-66861
+TX-01121,2025-09-26,CC-200,École A,Transport,Services ABC,130.22,INV-1920,PO-66861
+TX-01122,2025-11-23,CC-200,École A,Services,Services ABC,112.0,INV-6198,
+TX-01123,2025-10-09,CC-200,École A,Fournitures,Transport X,294.67,INV-1626,PO-66861
+TX-01124,2026-01-17,CC-100,École B,Transport,Fournisseur Nord,60.17,INV-7335,
+TX-01125,2026-01-03,CC-300,Centre administratif,IT,Services ABC,121.29,INV-4357,PO-66861
+TX-01126,2025-11-25,CC-100,Centre administratif,IT,TechQC,497.3,INV-2212,PO-66861
+TX-01127,2025-12-30,CC-300,École C,Transport,Papeterie Mauricie,465.1128983724903,INV-9808,
+TX-01128,2025-12-30,CC-300,École B,IT,Services ABC,115.53,INV-4623,
+TX-01129,2026-01-16,CC-200,École A,Fournitures,Papeterie Mauricie,283.44,INV-8100,PO-66861
+TX-01130,2025-12-17,CC-400,École C,IT,Papeterie Mauricie,62.01,INV-2924,PO-66861
+TX-01131,2025-10-19,CC-300,École A,Services,TechQC,981.22,INV-9623,
+TX-01132,2025-10-15,CC-100,École B,Services,Nouveau Fournisseur,47.18,INV-5882,PO-66861
+TX-01133,2025-11-18,CC-200,École C,Fournitures,Entretien Pro,461.17,INV-8810,PO-66861
+TX-01134,2025-12-27,CC-200,École A,Services,Papeterie Mauricie,498.83,INV-8400,
+TX-01135,2025-11-26,CC-200,École A,Transport,Papeterie Mauricie,328.86,INV-8933,PO-66861
+TX-01136,2025-11-05,CC-200,École A,IT,Papeterie Mauricie,156.96,INV-3156,PO-66861
+TX-01137,2026-01-01,CC-400,Centre administratif,Fournitures,Services ABC,228.64,INV-3895,PO-66861
+TX-01138,2025-12-01,CC-300,Centre administratif,Entretien,Entretien Pro,101.17,INV-2254,
+TX-01139,2025-10-12,CC-100,École A,Fournitures,Fournisseur Nord,306.76,INV-9579,PO-66861
+TX-01140,2025-11-29,CC-300,École B,Services,Services ABC,87.54,INV-2251,
+TX-01141,2025-11-23,CC-200,École C,Entretien,TechQC,151.71,INV-3587,PO-66861
+TX-01142,2025-10-12,CC-200,École C,Transport,TechQC,346.39,INV-6528,
+TX-01143,2025-10-30,CC-100,École B,Transport,Services ABC,87.86,INV-6037,PO-66861
+TX-01144,2025-12-30,CC-400,École B,Services,Entretien Pro,143.05,INV-1624,PO-66861
+TX-01145,2025-11-06,CC-400,École C,Transport,Papeterie Mauricie,201.7,INV-5722,PO-66861
+TX-01146,2025-09-30,CC-200,Centre administratif,Entretien,TechQC,75.78,INV-5737,PO-66861
+TX-01147,2025-12-24,CC-200,École A,Entretien,Fournisseur Nord,386.39,INV-4338,PO-66861
+TX-01148,2025-10-03,CC-200,École A,Fournitures,Entretien Pro,226.22,INV-8289,PO-66861
+TX-01149,2025-11-09,CC-200,École C,Transport,Fournisseur Nord,67.69,INV-2175,
+TX-01150,2025-10-30,CC-400,École B,Entretien,Papeterie Mauricie,175.82,INV-7897,PO-66861
+TX-01151,2025-12-10,CC-400,École A,Fournitures,Entretien Pro,109.51,INV-5747,
+TX-01152,2026-01-13,CC-400,École C,IT,Entretien Pro,118.22,INV-7030,PO-66861
+TX-01153,2026-01-15,CC-300,École A,Transport,Entretien Pro,190.54,INV-7400,PO-66861
+TX-01154,2025-10-31,CC-400,Centre administratif,Services,Entretien Pro,114.29,INV-1098,PO-66861
+TX-01155,2025-09-23,CC-100,École B,Services,Services ABC,339.32,INV-5965,PO-66861
+TX-01156,2025-11-07,CC-100,École A,IT,Fournisseur Nord,114.66,INV-4885,PO-66861
+TX-01157,2025-12-07,CC-200,Centre administratif,Fournitures,Papeterie Mauricie,343.13,INV-6966,PO-66861
+TX-01158,2025-10-18,CC-100,École B,Services,Fournisseur Nord,176.19,INV-3190,PO-66861
+TX-01159,2025-09-27,CC-300,Centre administratif,Services,Nouveau Fournisseur,442.62,INV-4789,PO-66861
+TX-01160,2025-12-24,CC-200,École B,IT,Fournisseur Nord,127.5,INV-5636,PO-66861
+TX-01161,2026-01-06,CC-100,École A,Services,Services ABC,130.53,INV-2621,PO-66861
+TX-01162,2025-09-26,CC-400,École C,Transport,Services ABC,85.7,INV-2366,PO-66861
+TX-01163,2026-01-13,CC-200,École A,Transport,Fournisseur Nord,263.93,INV-8682,PO-66861
+TX-01164,2025-10-04,CC-300,École A,Entretien,Papeterie Mauricie,333.47,INV-2216,PO-66861
+TX-01165,2026-01-01,CC-300,Centre administratif,Transport,Fournisseur Nord,718.72,INV-2199,PO-66861
+TX-01166,2026-01-05,CC-300,École C,Transport,Entretien Pro,419.41,INV-9561,PO-66861
+TX-01167,2025-12-16,CC-400,École B,Entretien,Transport X,213.23,INV-8660,PO-66861
+TX-01168,2025-12-12,CC-200,École C,Entretien,Papeterie Mauricie,158.04,INV-8924,PO-66861
+TX-01169,2025-12-10,CC-200,École C,IT,Entretien Pro,233.38,INV-1404,PO-66861
+TX-01170,2026-01-15,CC-400,École C,Transport,Transport X,178.03,INV-1879,PO-66861
+TX-01171,2025-10-08,CC-300,École C,Entretien,Services ABC,469.31,INV-2128,PO-66861
+TX-01172,2025-10-11,CC-100,École A,Services,Entretien Pro,334.81,INV-8448,PO-66861
+TX-01173,2025-10-29,CC-100,École B,IT,Entretien Pro,105.23,INV-4725,PO-66861
+TX-01174,2025-10-01,CC-300,École B,Entretien,TechQC,115.94,INV-1593,PO-66861
+TX-01175,2025-09-28,CC-100,École A,IT,Services ABC,440.86,INV-8662,PO-66861
+TX-01176,2025-09-22,CC-300,École B,Fournitures,Entretien Pro,221.46,INV-4050,PO-66861
+TX-01177,2025-12-04,CC-200,École C,Entretien,Entretien Pro,155.92,INV-1886,PO-66861
+TX-01178,2025-11-06,CC-400,École B,Entretien,Services ABC,391.94,INV-9944,PO-66861
+TX-01179,2025-10-19,CC-100,École B,IT,Fournisseur Nord,140.9,INV-9424,PO-66861
+TX-01180,2025-10-31,CC-400,École B,Entretien,Entretien Pro,151.13,INV-9464,PO-66861
+TX-01181,2025-10-16,CC-400,École A,Services,TechQC,134.32,INV-7922,PO-66861
+TX-01182,2025-10-29,CC-200,Centre administratif,Entretien,Services ABC,50.65,INV-5206,PO-66861
+TX-01183,2025-12-03,CC-300,École C,Services,TechQC,317.91,INV-7131,
+TX-01184,2025-11-11,CC-200,École A,IT,Services ABC,82.61,INV-7317,
+TX-01185,2025-12-26,CC-300,Centre administratif,Services,Entretien Pro,125.25,INV-4577,PO-66861
+TX-01186,2025-09-26,CC-400,Centre administratif,IT,Services ABC,111.77,INV-4443,PO-66861
+TX-01187,2025-10-03,CC-100,Centre administratif,IT,Services ABC,290.77,INV-3372,PO-66861
+TX-01188,2025-11-07,CC-300,École A,Entretien,Fournisseur Nord,173.37,INV-8637,PO-66861
+TX-01189,2025-10-18,CC-300,École A,Fournitures,Services ABC,183.1,INV-7320,PO-66861
+TX-01190,2025-12-09,CC-200,École A,Transport,Nouveau Fournisseur,85.18,INV-3844,PO-66861
+TX-01191,2025-12-04,CC-100,École A,Entretien,Services ABC,171.26,INV-1364,PO-66861
+TX-01192,2025-11-18,CC-100,École A,Entretien,Papeterie Mauricie,69.43,INV-2856,PO-66861
+TX-01193,2025-12-18,CC-100,Centre administratif,Transport,Nouveau Fournisseur,309.87,INV-6987,PO-66861
+TX-01194,2026-01-16,CC-400,École B,IT,Fournisseur Nord,230.07,INV-2299,PO-66861
+TX-01195,2025-12-02,CC-300,École C,Services,Services ABC,179.23,INV-6511,
+TX-01196,2025-10-24,CC-400,Centre administratif,Entretien,Entretien Pro,684.06,INV-6675,PO-66861
+TX-01197,2025-12-18,CC-200,Centre administratif,Transport,Fournisseur Nord,255.45,INV-8902,
+TX-01198,2025-10-27,CC-300,Centre administratif,Transport,Entretien Pro,267.01,INV-6019,PO-66861
+TX-01199,2025-11-08,CC-400,École A,Transport,Entretien Pro,198.84,INV-4567,
+TX-01200,2025-11-29,CC-200,Centre administratif,IT,Fournisseur Nord,159.93,INV-9123,PO-66861
